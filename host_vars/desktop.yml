@@ -1,0 +1,9 @@
+---
+# Desktop only.
+
+# keyd mouse.conf [ids]: Kensington Expert Mouse (from keyd.md).
+system_keyd_mouse_ids:
+  - "047d:1020"
+
+# COSMIC wallpaper (file in roles/user/files/wallpapers/).
+user_wallpaper: beach-1.jpg

@@ -1,0 +1,17 @@
+---
+# partitioning.md: zram swap. Takes effect after reboot.
+# Off on VMs (system_zram_enabled: false in vms.yml): they keep the
+# swap partition the openSUSE installer creates.
+- name: Install zram-generator
+  community.general.zypper:
+    name: zram-generator
+    state: present
+    disable_recommends: false   # install recommended packages, like a plain "zypper in"
+  when: system_zram_enabled
+
+- name: Configure zram swap
+  ansible.builtin.copy:
+    src: systemd/zram-generator.conf
+    dest: /etc/systemd/zram-generator.conf
+    mode: "0644"
+  when: system_zram_enabled

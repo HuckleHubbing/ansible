@@ -1,0 +1,43 @@
+---
+# Defaults for the system role. Override any of these in
+# group_vars/<group>.yml or host_vars/<host>.yml.
+
+# --- User ------------------------------------------------------------------
+system_user: "{{ main_user | default('kevin') }}"
+system_user_groups: [wheel]
+
+# Config files copied as-is live in roles/system/files/, laid out like /etc:
+#   sudoers.d/kevin, sudoers.d/pwfeedback      -> /etc/sudoers.d/
+#   systemd/system/zypper-refresh.{service,timer} -> /etc/systemd/system/
+#   systemd/zram-generator.conf                -> /etc/systemd/
+#   sddm.conf.d/10-theme.conf                  -> /etc/sddm.conf.d/
+#   keyd/keyboard.conf                         -> /etc/keyd/
+
+# --- zram swap ----------------------------------------------------------------
+# Config: files/systemd/zram-generator.conf. Set false where a swap partition is used.
+system_zram_enabled: true
+
+# --- systemd-boot menu --------------------------------------------------------
+system_loader_conf: /boot/efi/loader/loader.conf
+system_loader_timeout: 3
+system_loader_console_mode: "1"
+
+# --- Kernel command line (systemd-boot) ---------------------------------------
+# Set in group_vars/vms.yml, e.g. Virtual-1:1920x1080. Empty = no change.
+system_kernel_video: ""
+
+# --- keyd ---------------------------------------------------------------------
+# keyd does Dvorak at the device level, so the system keymap must stay US.
+# Otherwise every key is translated twice.
+system_keyd_enabled: true
+# Mouse IDs for /etc/keyd/mouse.conf. Different on every machine.
+# Find them with: sudo keyd monitor   (click the mouse buttons)
+# Empty = no mouse.conf on this machine.
+system_keyd_mouse_ids: []
+
+# --- SDDM login screen theme --------------------------------------------------
+# Monochrome theme, from the author's GitHub repo (sddm/themes/monochrome).
+# The theme is picked in files/sddm.conf.d/10-theme.conf.
+system_sddm_theme: monochrome
+system_sddm_theme_repo_archive: https://github.com/pwyde/monochrome-kde/archive/refs/heads/master.tar.gz
+system_sddm_theme_subdir: monochrome-kde-master/sddm/themes/monochrome

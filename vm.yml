@@ -1,0 +1,6 @@
+---
+# Configure the vm. Run: ansible-playbook vm.yml
+- name: Configure vm
+  ansible.builtin.import_playbook: common.yml
+  vars:
+    target: vm

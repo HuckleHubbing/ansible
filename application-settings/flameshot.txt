@@ -1,0 +1,14 @@
+###############################
+###### Flameshot Configs ######
+3##############################
+Set save location to ~/Pictures/Screenshots
+Disable notifications
+Set to launch on startup
+
+
+############################
+###### Cosmic Configs ######
+############################
+Create new keyboard shortcut.
+Command: flameshot gui
+Shortcut: Insert

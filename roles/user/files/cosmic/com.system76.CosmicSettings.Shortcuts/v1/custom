@@ -1,0 +1,251 @@
+{
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F6",
+        description: Some("St Petersburg"),
+    ): Spawn("wtype St Petersburg"),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "Right",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+            Alt,
+        ],
+        key: "Up",
+    ): MoveToPreviousWorkspace,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "minus",
+        description: Some("em dash"),
+    ): Spawn("wtype —"),
+    (
+        modifiers: [],
+        key: "Print",
+    ): System(Screenshot),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "Down",
+    ): NextWorkspace,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F1",
+        description: Some("Kevin"),
+    ): Spawn("wtype Kevin"),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+            Alt,
+        ],
+        key: "Down",
+    ): MoveToNextWorkspace,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "Up",
+    ): Maximize,
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "Left",
+    ): Move(Left),
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "Down",
+    ): Move(Down),
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "k",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "Up",
+    ): Move(Up),
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F3",
+        description: Some("Kevin Kurzawa"),
+    ): Spawn("wtype Kevin Kurzawa"),
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "Right",
+    ): Move(Right),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "k",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "j",
+    ): Disable,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F5",
+        description: Some("4420 Burlington Ave N"),
+    ): Spawn("wtype 4420 Burlington Ave N"),
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F7",
+        description: Some("321-223-1259"),
+    ): Spawn("wtype 321-223-1259"),
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "q",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "h",
+    ): Disable,
+    (
+        modifiers: [
+            Ctrl,
+            Alt,
+        ],
+        key: "Up",
+    ): Focus(Up),
+    (
+        modifiers: [],
+        key: "Insert",
+    ): System(Screenshot),
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "space",
+    ): Maximize,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F2",
+        description: Some("Kurzawa"),
+    ): Spawn("wtype Kurzawa"),
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "space",
+    ): Minimize,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "apostrophe",
+        description: Some("em dash"),
+    ): Spawn("wtype —"),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "Up",
+    ): PreviousWorkspace,
+    (
+        modifiers: [
+            Alt,
+        ],
+        key: "F4",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "l",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "Left",
+    ): Disable,
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "m",
+    ): Disable,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F4",
+        description: Some("kevinkurzawa@post.com"),
+    ): Spawn("wtype kevinkurzawa@post.com"),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "j",
+    ): Disable,
+    (
+        modifiers: [
+            Ctrl,
+            Alt,
+        ],
+        key: "Down",
+    ): Focus(Down),
+    (
+        modifiers: [
+            Super,
+            Ctrl,
+        ],
+        key: "space",
+    ): Close,
+    (
+        modifiers: [
+            Alt,
+        ],
+        key: "Up",
+    ): Maximize,
+    (
+        modifiers: [
+            Ctrl,
+        ],
+        key: "F8",
+        description: Some("3212231259"),
+    ): Spawn("wtype 3212231259"),
+}

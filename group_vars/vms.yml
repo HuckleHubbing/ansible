@@ -1,0 +1,24 @@
+---
+# OS: OpenSUSE Tumbleweed
+# Machine Type: Virtual machines only.
+# Notes: These are in addition to group_vars/all.yml.
+
+app_packages: []
+
+# Standalone RPMs with no repo. Versioned URLs: update when you want a newer build.
+# Leave url empty to skip.
+app_rpm_urls: []
+
+app_flatpaks:
+  - io.github.quodlibet.ExFalso
+
+app_services: []
+
+# keyd: off. Boxes passes the host's keyd output (already Dvorak) into the VM.
+system_keyd_enabled: false
+
+# Papirus folder color (papirus-folders -l --theme Papirus for the list).
+papirus_folder_color: carmine
+
+# zram swap: off. VMs keep the installer's swap partition.
+system_zram_enabled: false

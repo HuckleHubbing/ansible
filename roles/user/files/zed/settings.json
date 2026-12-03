@@ -1,0 +1,88 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "markdown_preview": {
+    "font_size": 19.0,
+    "font_family": ".SystemUIFont"
+  },
+  "buffer_font_family": "NotoMono Nerd Font Mono",
+  "terminal": {
+    "font_size": 13.0,
+    "font_family": "Hack Nerd Font Mono"
+  },
+  "prettier": {
+    "parser": ""
+  },
+  "tab_bar": {
+    "show_tab_bar_buttons": false,
+    "show_nav_history_buttons": false
+  },
+  "tabs": {
+    "activate_on_close": "neighbour",
+    "git_status": true
+  },
+  "auto_indent": "syntax_aware",
+  "agent": {
+    "favorite_models": [],
+    "model_parameters": [],
+    "enable_feedback": false
+  },
+  "show_edit_predictions": true,
+  "edit_predictions": {
+    "mode": "subtle"
+  },
+  "extend_comment_on_newline": false,
+  "middle_click_paste": false,
+  "hover_popover_sticky": false,
+  "hover_popover_enabled": false,
+  "soft_wrap": "editor_width",
+  "tab_size": 3,
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    },
+    "enable_diff": true
+  },
+  "show_completion_documentation": false,
+  "show_completions_on_input": false,
+  "show_whitespaces": "selection",
+  "show_wrap_guides": true,
+  "toolbar": {
+    "selections_menu": true,
+    "quick_actions": false,
+    "breadcrumbs": false
+  },
+  "inline_code_actions": true,
+  "gutter": {
+    "folds": false,
+    "bookmarks": false,
+    "breakpoints": false,
+    "runnables": false,
+    "line_numbers": true
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "on_last_window_closed": "quit_app",
+  "hard_tabs": true,
+  "when_closing_with_no_tabs": "close_window",
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "SublimeText",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+}

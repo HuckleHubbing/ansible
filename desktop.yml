@@ -1,0 +1,6 @@
+---
+# Configure the desktop. Run: ansible-playbook desktop.yml
+- name: Configure desktop
+  ansible.builtin.import_playbook: common.yml
+  vars:
+    target: desktop

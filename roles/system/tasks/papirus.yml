@@ -1,0 +1,18 @@
+---
+# Papirus folder color. Set papirus_folder_color in group_vars
+# (workstations.yml, vms.yml). Colors: papirus-folders -l --theme Papirus
+# folder.svg links to folder-<color>.svg, so it shows the current color.
+# A Papirus package update resets it; the next run puts it back.
+- name: Check current folder icon
+  ansible.builtin.stat:
+    path: /usr/share/icons/Papirus/48x48/places/folder.svg
+  register: system_papirus_icon
+  when: papirus_folder_color is defined
+
+- name: Set Papirus folder color
+  ansible.builtin.command: >-
+    papirus-folders --theme Papirus --color {{ papirus_folder_color }}
+  when:
+    - papirus_folder_color is defined
+    - system_papirus_icon.stat.lnk_target | default('') != 'folder-' ~ papirus_folder_color ~ '.svg'
+  changed_when: true

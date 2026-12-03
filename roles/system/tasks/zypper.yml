@@ -1,0 +1,31 @@
+---
+# zypper.md: turn off autorefresh, refresh once a day on a timer instead.
+# Timer schedule: files/systemd/system/zypper-refresh.timer
+- name: List repos (XML)
+  ansible.builtin.command: zypper --xmlout lr
+  register: system_zypper_repos
+  changed_when: false
+
+- name: Turn off autorefresh on all repos
+  ansible.builtin.command: zypper modifyrepo --all --no-refresh
+  when: "'autorefresh=\"1\"' in system_zypper_repos.stdout"
+  changed_when: true
+
+- name: Install zypper-refresh service and timer
+  ansible.builtin.copy:
+    src: "systemd/system/{{ item }}"
+    dest: "/etc/systemd/system/{{ item }}"
+    mode: "0644"
+  loop:
+    - zypper-refresh.service
+    - zypper-refresh.timer
+  notify: Reload systemd
+
+- name: Apply systemd changes before enabling timer
+  ansible.builtin.meta: flush_handlers
+
+- name: Enable zypper-refresh timer
+  ansible.builtin.systemd_service:
+    name: zypper-refresh.timer
+    enabled: true
+    state: started

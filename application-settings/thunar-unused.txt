@@ -1,0 +1,42 @@
+
+####################
+###### Thunar ######
+####################
+
+###### Color ######
+Add the following to ~/.config/gtk-3.0/gtk.css
+
+/* set active tab color */
+.thunar notebook {border-width: 10px; border-color: red}
+/* set text color in inactive pane ... doesn't work */
+/* .thunar .split-view-inactive-pane .view {font-color: gray} */
+/* set border color of active pane */
+.thunar notebook  {border-width: 6px; border-color: #18786F; border-style: solid}
+/* set border color of inactive pane */
+.thunar .split-view-inactive-pane {border-width: 6px; border-color: gray; border-style: transparent}
+
+/*.thunar .sidebar .view {background-color: #a4a4a4;}*/
+.thunar .sidebar .view {background-color: #778ba5;}
+.thunar .standard-view .view {background-color: #bdbdbd;}
+.thunar .standard-view .view:selected {background:#506385;}
+
+
+###### Set a File Manager as Default Other Than Nautilus ######
+If using a file browser other than Nautilus.
++ Edit ~/.local/share/applications/mimeapps.list
+	+ Create if it's not there
+	+ This is to use this file browser as the default browser
+	+ Add the line: [Default Applications]
+	+ Add the line: inode/directory=<appname>.desktop
+		+ I.e. inode/directory=spacefm.desktop
+	+ $ xdg-mime default nemo.desktop inode/directory application/x-gnome-saved-search
+	
++ Also, need to change the mime type in /usr/share/applications/gnome-mimeapps.list.
+	Change inode/directory to <application>.desktop
+	This allows apps to open the proper app when doing it as an internal function.
+
+2024-01-01 Config
+[Default Applications]
+inode/directory=thunar.desktop
+xdg-mime default thunar.desktop inode/directory application/x-gnome-saved-search
+

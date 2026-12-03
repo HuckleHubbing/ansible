@@ -1,0 +1,11 @@
+# Managed by Ansible (roles/system). IDs come from system_keyd_mouse_ids
+# in host_vars/<host>.yml. Find a mouse ID with: sudo keyd monitor
+[ids]
+{% for id in system_keyd_mouse_ids %}
+{{ id }}
+{% endfor %}
+
+[main]
+middlemouse = C-c
+mouse1 = C-v
+middlemouse+mouse1 = C-x

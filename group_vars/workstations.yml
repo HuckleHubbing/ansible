@@ -1,0 +1,43 @@
+---
+# OS: OpenSUSE Tumbleweed
+# Machine Type: Desktop + laptop only.
+# Notes: These are in addition to group_vars/all.yml.
+
+app_packages:
+  - distrobox
+  - ffmpeg
+  - foliate
+  - gimp
+  - keyd
+  - kid3-cli
+  - luckybackup
+  - opus-tools
+  - pithos
+  - shotwell
+  - steam
+  - torbrowser-launcher
+  - vlc
+  - vorbis-tools
+
+# Standalone RPMs with no repo. Versioned URLs: update when you want a newer build.
+# Leave url empty to skip.
+app_rpm_urls:
+  - name: duplicati
+    url: "https://updates.duplicati.com/stable/duplicati-2.4.1.1_stable_2026-11-25-linux-x64-gui.rpm"
+
+app_flatpaks:
+  - com.heroicgameslauncher.hgl
+  - com.usebottles.bottles
+  - io.exodus.Exodus
+  - info.portfolio_performance.PortfolioPerformance
+  - io.github.quodlibet.QuodLibet
+  - io.github.quodlibet.ExFalso
+  - org.onlyoffice.desktopeditors
+
+# --- Codecs (Packman via `opi codecs`) ----------------------------------------
+install_codecs: true
+
+app_services: []
+
+# Papirus folder color (papirus-folders -l --theme Papirus for the list).
+papirus_folder_color: nordic

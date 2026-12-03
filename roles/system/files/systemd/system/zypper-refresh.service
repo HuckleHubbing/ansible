@@ -1,0 +1,9 @@
+[Unit]
+Description=Refresh zypper repositories
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=ZYPP_LOCK_TIMEOUT=600
+ExecStart=/usr/bin/zypper --non-interactive --quiet refresh

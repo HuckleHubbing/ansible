@@ -1,0 +1,1 @@
+Set font to Hack. Preferrably the Nerd Font version if using lsd vs ls.

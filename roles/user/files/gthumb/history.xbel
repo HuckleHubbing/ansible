@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/kevin/pictures/album/2016/11-november" added="2026-11-28T21:45:44.243102Z" modified="2026-11-28T21:45:44.243105Z" visited="2026-11-28T21:45:44.243102Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243104Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/miscellaneous/personal-background" added="2026-11-28T21:45:44.243107Z" modified="2026-11-28T21:45:44.243108Z" visited="2026-11-28T21:45:44.243107Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243107Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/travel" added="2026-11-28T21:45:44.243109Z" modified="2026-11-28T21:45:44.243112Z" visited="2026-11-28T21:45:44.243109Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243110Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/miscellaneous/project-ideas" added="2026-11-28T21:45:44.243113Z" modified="2026-11-28T21:45:44.243116Z" visited="2026-11-28T21:45:44.243113Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243114Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/miscellaneous/computer-case" added="2026-11-28T21:45:44.243117Z" modified="2026-11-28T21:45:44.243123Z" visited="2026-11-28T21:45:44.243117Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243120Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/miscellaneous/disasters-and-emergencies" added="2026-11-28T21:45:44.243124Z" modified="2026-11-28T21:45:44.243127Z" visited="2026-11-28T21:45:44.243124Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243125Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/pictures/misc" added="2026-11-28T21:45:44.243128Z" modified="2026-11-28T21:45:44.243129Z" visited="2026-11-28T21:45:44.243128Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243128Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/storage-mega/pictures/kevin" added="2026-11-28T21:45:44.243132Z" modified="2026-11-28T21:45:44.243134Z" visited="2026-11-28T21:45:44.243132Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243133Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/pictures/profile-pictures" added="2026-11-28T21:45:44.243134Z" modified="2026-11-28T21:45:44.243136Z" visited="2026-11-28T21:45:44.243135Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243135Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/pictures" added="2026-11-28T21:45:44.243137Z" modified="2026-11-28T21:45:44.243141Z" visited="2026-11-28T21:45:44.243137Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243138Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/temp" added="2026-11-28T21:45:44.243141Z" modified="2026-11-28T21:45:44.243143Z" visited="2026-11-28T21:45:44.243142Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243142Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/temp/dads-phone/pictures" added="2026-11-28T21:45:44.243143Z" modified="2026-11-28T21:45:44.243144Z" visited="2026-11-28T21:45:44.243143Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243144Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/temp/0-books-new/Score,%20The%20by%20C%20Thi%20Nguyen" added="2026-11-28T21:45:44.243145Z" modified="2026-11-28T21:45:44.243146Z" visited="2026-11-28T21:45:44.243145Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243146Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kevin/temp/0-books-new/American%20Way%20of%20Killing,%20The%20by%20Malcolm%20Gladwell" added="2026-11-28T21:45:44.243147Z" modified="2026-11-28T21:45:44.243149Z" visited="2026-11-28T21:45:44.243147Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243148Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///usr/share/sddm/themes/Ocean" added="2026-11-28T21:45:44.243149Z" modified="2026-11-28T21:45:44.243153Z" visited="2026-11-28T21:45:44.243149Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gthumb" exec="&apos;gthumb %u&apos;" modified="2026-11-28T21:45:44.243150Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

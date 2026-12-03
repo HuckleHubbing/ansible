@@ -1,0 +1,31 @@
+Defaults editor=/usr/bin/nano
+
+# --- Duplicati. Was for a setup using scripts --- #
+# Cmnd_Alias DUP =	/usr/bin/killall duplicati, \
+#			/usr/bin/killall duplicati-service, \
+#			/usr/bin/killall duplicati-server
+
+# --- Keyboard and mouse remapping --- #
+Cmnd_Alias KEYS = 	/usr/bin/systemctl start keyd, \
+			/usr/bin/systemctl stop keyd
+#			/usr/bin/input-remapper-gtk
+
+Cmnd_Alias MISC = 	/usr/bin/cat, /usr/bin/bat, \
+			/usr/bin/loadkeys, \
+			/usr/bin/ls, /usr/bin/lsd
+#			/usr/bin/rsync
+#			/usr/bin/find, /usr/bin/fd
+
+# --- Package manager tools --- #
+Cmnd_Alias PKG = 	/usr/bin/zypper dup, \
+			/usr/bin/zypper refresh, \
+			/usr/bin/zypper se *, \
+			/usr/bin/zypper search *
+# --- Fedora-only --- #
+#		 	/usr/bin/dnf autoremove *, \
+#			/usr/bin/dnf update, \
+#			/usr/bin/dnf upgrade
+
+Cmnd_Alias SYS = 	/usr/bin/systemctl status *
+
+kevin ALL=(ALL) NOPASSWD: KEYS, MISC, PKG, SYS

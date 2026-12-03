@@ -1,0 +1,13 @@
+---
+- name: Check for Packman repo
+  ansible.builtin.command: zypper --non-interactive lr -u
+  register: codecs_repo_list
+  changed_when: false
+  when: install_codecs | default(false)
+
+- name: Install codecs with opi (adds Packman, switches vendor)
+  ansible.builtin.command: opi -n codecs
+  when:
+    - install_codecs | default(false)
+    - "'packman' not in codecs_repo_list.stdout | lower"
+  changed_when: true

@@ -1,0 +1,107 @@
+---
+# App configs copied from roles/user/files/ into the home folder.
+# First run on a machine: replace whatever is there (COSMIC and other apps
+# write default configs at first login, which would otherwise block ours).
+# Later runs: only fill in missing files, unless user_config_overwrite=true.
+# The marker file records that the first run happened.
+- name: Check for first-run marker
+  ansible.builtin.stat:
+    path: "{{ user_home }}/{{ user_configs_marker }}"
+  register: user_marker
+
+- name: Decide whether to replace existing configs
+  ansible.builtin.set_fact:
+    user_configs_force: "{{ user_config_overwrite or not user_marker.stat.exists }}"
+
+- name: Create parent folders for app configs
+  ansible.builtin.file:
+    path: "{{ (user_home ~ '/' ~ item.dest) | dirname }}"
+    state: directory
+    mode: "0755"
+  loop: "{{ user_configs }}"
+  loop_control:
+    label: "{{ item.dest }}"
+  when: (role_path ~ '/files/' ~ item.src) is exists
+
+- name: Copy app configs
+  ansible.builtin.copy:
+    src: "{{ item.src }}"
+    dest: "{{ user_home }}/{{ item.dest }}"
+    force: "{{ user_configs_force }}"
+    mode: preserve
+  loop: "{{ user_configs }}"
+  loop_control:
+    label: "{{ item.dest }}"
+  when: (role_path ~ '/files/' ~ item.src) is exists
+
+# Thunar keeps its view settings (compact view, icon size, etc.) in xfconf.
+# xfconfd holds them in memory and writes them back when it exits, so a
+# file copied while Thunar/xfconfd run gets overwritten. Stop both first.
+- name: Check current Thunar xfconf file
+  ansible.builtin.stat:
+    path: "{{ user_home }}/.config/{{ user_thunar_xfconf }}"
+  register: user_thunar_xml
+  when: (role_path ~ '/files/' ~ user_thunar_xfconf) is exists
+
+- name: Decide whether Thunar settings need replacing
+  ansible.builtin.set_fact:
+    user_thunar_replace: >-
+      {{ (not user_thunar_xml.stat.exists)
+         or (user_configs_force
+             and user_thunar_xml.stat.checksum
+                 != (lookup('ansible.builtin.file', role_path ~ '/files/' ~ user_thunar_xfconf, rstrip=false) | hash('sha1'))) }}
+  when: (role_path ~ '/files/' ~ user_thunar_xfconf) is exists
+
+- name: Stop Thunar and xfconfd before replacing settings
+  ansible.builtin.command: "{{ item }}"
+  loop:
+    - thunar -q
+    - pkill -x xfconfd
+  register: user_thunar_stop
+  changed_when: user_thunar_stop.rc == 0
+  failed_when: false
+  when: user_thunar_replace | default(false) | bool
+
+- name: Create xfconf folder
+  ansible.builtin.file:
+    path: "{{ (user_home ~ '/.config/' ~ user_thunar_xfconf) | dirname }}"
+    state: directory
+    mode: "0755"
+  when: user_thunar_replace | default(false) | bool
+
+- name: Copy Thunar xfconf settings
+  ansible.builtin.copy:
+    src: "{{ user_thunar_xfconf }}"
+    dest: "{{ user_home }}/.config/{{ user_thunar_xfconf }}"
+    mode: "0644"
+  when: user_thunar_replace | default(false) | bool
+
+# --- Wallpaper ---------------------------------------------------------------
+- name: Copy wallpapers to ~/pictures/wallpapers
+  ansible.builtin.copy:
+    src: wallpapers/
+    dest: "{{ user_home }}/pictures/wallpapers/"
+    mode: "0644"
+    directory_mode: "0755"
+
+# COSMIC stores its settings as small text files; these two name the wallpaper.
+# Written after the COSMIC folder copy, so the per-machine choice wins.
+- name: Set COSMIC wallpaper
+  ansible.builtin.template:
+    src: "{{ item.src }}"
+    dest: "{{ user_home }}/.config/cosmic/{{ item.dest }}"
+    mode: "0644"
+    force: "{{ user_configs_force }}"
+  loop:
+    - { src: cosmic-background-all.j2, dest: com.system76.CosmicBackground/v1/all }
+    - { src: cosmic-custom-images.j2, dest: com.system76.CosmicSettings.Wallpaper/v1/custom-images }
+  loop_control:
+    label: "{{ item.dest }}"
+
+- name: Record first run of app configs
+  ansible.builtin.file:
+    path: "{{ user_home }}/{{ user_configs_marker }}"
+    state: touch
+    mode: "0644"
+    modification_time: preserve
+    access_time: preserve

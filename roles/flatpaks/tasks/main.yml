@@ -1,0 +1,18 @@
+---
+- name: Build flatpak list for this host
+  ansible.builtin.set_fact:
+    flatpaks_all: "{{ base_flatpaks | default([]) + app_flatpaks | default([]) }}"
+
+- name: Add Flathub remote
+  community.general.flatpak_remote:
+    name: flathub
+    flatpakrepo_url: https://dl.flathub.org/repo/flathub.flatpakrepo
+    state: present
+  when: flatpaks_all | length > 0
+
+- name: Install flatpaks (system-wide)
+  community.general.flatpak:
+    name: "{{ flatpaks_all }}"
+    remote: flathub
+    state: present
+  when: flatpaks_all | length > 0

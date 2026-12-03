@@ -1,0 +1,121 @@
+---
+# Files in the user's home. Every task runs as the user, not root.
+
+# --- XDG user folders ------------------------------------------------------------
+- name: Create ~/.config (missing before first desktop login)
+  ansible.builtin.file:
+    path: "{{ user_home }}/.config"
+    state: directory
+    mode: "0755"
+  tags: [user, user-dirs, portal]
+
+- name: Create folders that user-dirs.dirs points to
+  ansible.builtin.file:
+    path: "{{ user_home }}/{{ item }}"
+    state: directory
+    mode: "0755"
+  loop: "{{ user_xdg_dirs }}"
+  tags: [user, user-dirs]
+
+- name: Install user-dirs.dirs
+  ansible.builtin.copy:
+    src: user-dirs.dirs
+    dest: "{{ user_home }}/.config/user-dirs.dirs"
+    mode: "0644"
+  tags: [user, user-dirs]
+
+- name: Check for default XDG folders
+  ansible.builtin.stat:
+    path: "{{ user_home }}/{{ item }}"
+  loop: "{{ user_default_dirs }}"
+  register: user_default_dirs_stat
+  tags: [user, user-dirs]
+
+# rmdir only removes empty folders. A folder with files in it stays.
+- name: Remove default XDG folders if empty
+  ansible.builtin.command: rmdir "{{ item.stat.path }}"
+  loop: "{{ user_default_dirs_stat.results | selectattr('stat.exists') | selectattr('stat.isdir') | list }}"
+  loop_control:
+    label: "{{ item.item }}"
+  register: user_rmdir
+  changed_when: user_rmdir.rc == 0
+  failed_when: false
+  tags: [user, user-dirs]
+
+# --- File chooser portal ----------------------------------------------------------
+- name: Create xdg-desktop-portal config folder
+  ansible.builtin.file:
+    path: "{{ user_home }}/.config/xdg-desktop-portal"
+    state: directory
+    mode: "0755"
+  tags: [user, portal]
+
+- name: Use GTK portal (file chooser)
+  ansible.builtin.copy:
+    src: portals.conf
+    dest: "{{ user_home }}/.config/xdg-desktop-portal/portals.conf"
+    mode: "0644"
+  tags: [user, portal]
+
+# --- adw-gtk3 theme ----------------------------------------------------------------
+- name: Check for adw-gtk3
+  ansible.builtin.stat:
+    path: "{{ user_home }}/.local/share/themes/{{ user_gtk_theme }}"
+  register: user_adw_stat
+  tags: [user, theme]
+
+- name: Look up latest adw-gtk3 release
+  ansible.builtin.uri:
+    url: "{{ user_adw_gtk3_api }}"
+    return_content: true
+  register: user_adw_release
+  when: not user_adw_stat.stat.exists
+  tags: [user, theme]
+
+- name: Create themes folder
+  ansible.builtin.file:
+    path: "{{ user_home }}/.local/share/themes"
+    state: directory
+    mode: "0755"
+  tags: [user, theme]
+
+- name: Download and unpack adw-gtk3
+  ansible.builtin.unarchive:
+    src: >-
+      {{ user_adw_release.json.assets
+         | map(attribute='browser_download_url')
+         | select('search', '\.tar\.xz$') | first }}
+    dest: "{{ user_home }}/.local/share/themes"
+    remote_src: true
+  when: not user_adw_stat.stat.exists
+  tags: [user, theme]
+
+# Select the theme. gsettings needs a D-Bus session; dbus-run-session starts a
+# temporary one, so this works from a TTY before the first desktop login.
+# "env -u DCONF_PROFILE" writes to the normal user settings file
+# (~/.config/dconf/user). COSMIC sessions read that file as a fallback,
+# and GNOME sessions read it directly.
+- name: Read current GTK theme
+  ansible.builtin.command: >-
+    env -u DCONF_PROFILE dbus-run-session
+    gsettings get org.gnome.desktop.interface gtk-theme
+  register: user_gtk_current
+  changed_when: false
+  tags: [user, theme]
+
+- name: Set GTK theme
+  ansible.builtin.command: >-
+    env -u DCONF_PROFILE dbus-run-session
+    gsettings set org.gnome.desktop.interface gtk-theme {{ user_gtk_theme }}
+  when: user_gtk_current.stdout | trim != "'" ~ user_gtk_theme ~ "'"
+  changed_when: true
+  tags: [user, theme]
+
+# --- App configs ---------------------------------------------------------
+- name: App configs
+  ansible.builtin.import_tasks: configs.yml
+  tags: [user, configs]
+
+- name: Dconf app settings
+  ansible.builtin.import_tasks: dconf.yml
+  tags: [user, configs, dconf]

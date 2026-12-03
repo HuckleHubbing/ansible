@@ -1,0 +1,13 @@
+---
+- name: Reload systemd
+  ansible.builtin.systemd_service:
+    daemon_reload: true
+
+- name: Reload keyd
+  ansible.builtin.command: keyd reload
+  changed_when: true
+  failed_when: false        # keyd may not be running yet; enable task starts it
+
+- name: Update boot entries
+  ansible.builtin.command: sdbootutil update-all-entries
+  changed_when: true

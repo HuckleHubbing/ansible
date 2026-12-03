@@ -1,0 +1,26 @@
+---
+- name: Build repo list for this host
+  ansible.builtin.set_fact:
+    repos_all: "{{ base_repos | default([]) + app_repos | default([]) }}"
+
+- name: Import repo GPG keys
+  ansible.builtin.rpm_key:
+    key: "{{ item.key }}"
+    state: present
+  loop: "{{ repos_all }}"
+  loop_control:
+    label: "{{ item.name }}"
+
+- name: Add zypper repos and disable autorefresh
+  community.general.zypper_repository:
+    name: "{{ item.name }}"
+    repo: "{{ item.repo }}"
+    autorefresh: false
+    state: present
+  loop: "{{ repos_all }}"
+  loop_control:
+    label: "{{ item.name }}"
+
+- name: Refresh repo metadata
+  ansible.builtin.command: zypper --non-interactive --gpg-auto-import-keys refresh
+  changed_when: false

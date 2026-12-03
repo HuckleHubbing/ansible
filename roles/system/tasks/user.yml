@@ -1,0 +1,19 @@
+---
+- name: Add user to groups
+  ansible.builtin.user:
+    name: "{{ system_user }}"
+    groups: "{{ system_user_groups }}"
+    append: true
+
+# files/sudoers.d/* -> /etc/sudoers.d/  (each checked by visudo first)
+- name: Install sudoers files
+  ansible.builtin.copy:
+    src: "sudoers.d/{{ item }}"
+    dest: "/etc/sudoers.d/{{ item }}"
+    owner: root
+    group: root
+    mode: "0440"
+    validate: visudo -cf %s
+  loop:
+    - kevin
+    - pwfeedback

@@ -1,0 +1,78 @@
+---
+# keyd.md: Dvorak + qwerty toggle + Ctrl shortcuts at qwerty positions.
+# Config files: roles/system/files/keyd/keyboard.conf (same everywhere)
+#               roles/system/templates/keyd-mouse.conf.j2 ([ids] per machine)
+
+- name: Install keyd
+  community.general.zypper:
+    name: keyd
+    state: present
+    disable_recommends: false   # install recommended packages, like a plain "zypper in"
+  when: system_keyd_enabled
+
+- name: Read current keymap
+  ansible.builtin.command: localectl status
+  register: system_localectl
+  changed_when: false
+  when: system_keyd_enabled
+
+# keyd already turns keys into Dvorak. A Dvorak system keymap on top
+# translates every key twice, so keep the X11 and console keymaps US.
+- name: Keep X11 keymap US (SDDM uses it)
+  ansible.builtin.command: localectl set-x11-keymap us pc105
+  when:
+    - system_keyd_enabled
+    - "'X11 Layout: us' not in system_localectl.stdout or 'X11 Variant:' in system_localectl.stdout"
+  changed_when: true
+
+- name: Keep console keymap US
+  ansible.builtin.command: localectl set-keymap us
+  when:
+    - system_keyd_enabled
+    - "'VC Keymap: us' not in system_localectl.stdout"
+  changed_when: true
+
+- name: Create /etc/keyd
+  ansible.builtin.file:
+    path: /etc/keyd
+    state: directory
+    mode: "0755"
+  when: system_keyd_enabled
+
+- name: Install keyboard.conf
+  ansible.builtin.copy:
+    src: keyd/keyboard.conf
+    dest: /etc/keyd/keyboard.conf
+    mode: "0644"
+  notify: Reload keyd
+  when:
+    - system_keyd_enabled
+    - lookup('ansible.builtin.fileglob', role_path ~ '/files/keyd/keyboard.conf') | length > 0
+
+- name: Install mouse.conf (only where system_keyd_mouse_ids is set)
+  ansible.builtin.template:
+    src: keyd-mouse.conf.j2
+    dest: /etc/keyd/mouse.conf
+    mode: "0644"
+  notify: Reload keyd
+  when:
+    - system_keyd_enabled
+    - system_keyd_mouse_ids | length > 0
+    - lookup('ansible.builtin.fileglob', role_path ~ '/templates/keyd-mouse.conf.j2') | length > 0
+
+- name: Remind to set mouse IDs
+  ansible.builtin.debug:
+    msg: >-
+      No system_keyd_mouse_ids for {{ inventory_hostname }}, so no mouse.conf.
+      Run "sudo keyd monitor", click the mouse buttons, and put the
+      xxxx:xxxx ID in host_vars/{{ inventory_hostname }}.yml.
+  when:
+    - system_keyd_enabled
+    - system_keyd_mouse_ids | length == 0
+
+- name: Enable keyd
+  ansible.builtin.systemd_service:
+    name: keyd
+    enabled: true
+    state: started
+  when: system_keyd_enabled

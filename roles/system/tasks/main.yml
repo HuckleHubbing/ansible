@@ -1,0 +1,29 @@
+---
+# Each file maps to a note in ~/technical/configurations/system-settings.
+- name: User and sudo
+  ansible.builtin.import_tasks: user.yml
+  tags: [system, sudo]
+
+- name: Zypper refresh
+  ansible.builtin.import_tasks: zypper.yml
+  tags: [system, zypper]
+
+- name: Zram swap
+  ansible.builtin.import_tasks: zram.yml
+  tags: [system, zram]
+
+- name: Boot menu and kernel command line
+  ansible.builtin.import_tasks: boot.yml
+  tags: [system, boot]
+
+- name: Keyd keyboard and mouse remapping
+  ansible.builtin.import_tasks: keyd.yml
+  tags: [system, keyd]
+
+- name: SDDM theme
+  ansible.builtin.import_tasks: sddm.yml
+  tags: [system, sddm]
+
+- name: Papirus folder color
+  ansible.builtin.import_tasks: papirus.yml
+  tags: [system, papirus]

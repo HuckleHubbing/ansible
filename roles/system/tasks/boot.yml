@@ -1,0 +1,60 @@
+---
+# systemd-boot.md: smaller boot menu text, 3 second timeout.
+- name: Check for systemd-boot loader.conf
+  ansible.builtin.stat:
+    path: "{{ system_loader_conf }}"
+  register: system_loader_stat
+
+- name: Set boot menu timeout and console mode
+  ansible.builtin.lineinfile:
+    path: "{{ system_loader_conf }}"
+    regexp: "^{{ item.key }}\\b"
+    line: "{{ item.key }} {{ item.value }}"
+  loop:
+    - { key: timeout, value: "{{ system_loader_timeout }}" }
+    - { key: console-mode, value: "{{ system_loader_console_mode }}" }
+  loop_control:
+    label: "{{ item.key }}"
+  when: system_loader_stat.stat.exists
+
+# systemd-boot also reads a timeout stored in UEFI firmware memory
+# (EFI variable LoaderConfigTimeout), and that one wins over loader.conf.
+# Your VM shows 8 s with loader.conf at 3, which points to this variable.
+# Removing it ("bootctl set-timeout \"\"") lets loader.conf decide.
+- name: Check for timeout stored in UEFI firmware
+  ansible.builtin.stat:
+    path: /sys/firmware/efi/efivars/LoaderConfigTimeout-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f
+  register: system_efi_timeout
+
+- name: Remove UEFI timeout so loader.conf's timeout is used
+  ansible.builtin.command: bootctl set-timeout ""
+  when: system_efi_timeout.stat.exists
+  changed_when: true
+
+# VM console resolution (video=...). Set system_kernel_video in group_vars/vms.yml.
+- name: Check for /etc/kernel/cmdline
+  ansible.builtin.stat:
+    path: /etc/kernel/cmdline
+  register: system_cmdline_stat
+  when: system_kernel_video | length > 0
+
+- name: Read kernel command line
+  ansible.builtin.slurp:
+    src: /etc/kernel/cmdline
+  register: system_cmdline_raw
+  when:
+    - system_kernel_video | length > 0
+    - system_cmdline_stat.stat.exists
+
+- name: Set video= on kernel command line
+  ansible.builtin.copy:
+    dest: /etc/kernel/cmdline
+    mode: "0644"
+    content: >-
+      {{ ((system_cmdline_raw.content | b64decode | trim).split()
+         | reject('match', '^video=') | list
+         + ['video=' ~ system_kernel_video]) | join(' ') }}
+  notify: Update boot entries
+  when:
+    - system_kernel_video | length > 0
+    - system_cmdline_stat.stat.exists

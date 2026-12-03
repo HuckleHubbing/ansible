@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FileZilla3 version="3.72.1" platform="*nix">
+	<Server Host="10.1.1.21" Port="2222">
+		<Hostkey>AAAAC3NzaC1lZDI1NTE5AAAAIJTKbTmCkDC6uIrVdcJC/9voDphucAEyCw3smB43Sryj</Hostkey>
+	</Server>
+</FileZilla3>

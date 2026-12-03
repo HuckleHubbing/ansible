@@ -1,0 +1,69 @@
+---
+# Ansible's zypper module skips "recommended" packages unless told otherwise.
+# A plain "zypper in" installs them. Without them, SDDM's Xorg login screen
+# had no keyboard/mouse driver (xf86-input-libinput). So recommends are on.
+- name: Install zypper packages
+  community.general.zypper:
+    name: "{{ base_packages | default([]) + app_packages | default([]) }}"
+    state: present
+    disable_recommends: false   # install recommended packages, like a plain "zypper in"
+
+# Standalone RPMs from base_rpm_urls / app_rpm_urls in group_vars.
+# "name" must be the RPM's package name (what "rpm -q <name>" finds).
+# Every URL in those lists has been checked by hand, so unsigned RPMs are
+# accepted here (--allow-unsigned-rpm). An RPM that IS signed is still
+# checked, and fails if the signature is bad. Repo packages are unaffected.
+- name: Combine RPM lists
+  ansible.builtin.set_fact:
+    packages_rpm_urls: >-
+      {{ ((base_rpm_urls | default([]) or []) + (app_rpm_urls | default([]) or []))
+         | selectattr('url') | list }}
+
+- name: List installed packages
+  ansible.builtin.package_facts:
+
+- name: Install RPMs from URL (skipped if already installed)
+  ansible.builtin.command: >-
+    zypper --non-interactive install --allow-unsigned-rpm {{ item.url }}
+  loop: "{{ packages_rpm_urls }}"
+  loop_control:
+    label: "{{ item.name }}"
+  when: item.name not in ansible_facts.packages
+  changed_when: true
+
+- name: Enable services
+  ansible.builtin.systemd_service:
+    name: "{{ item }}"
+    enabled: true
+    state: started
+  loop: "{{ app_services | default([]) }}"
+
+- name: Set login shell to fish (/usr/bin/fish, matches /etc/shells)
+  ansible.builtin.user:
+    name: "{{ main_user }}"
+    shell: /usr/bin/fish
+
+- name: Check default boot target
+  ansible.builtin.command: systemctl get-default
+  register: packages_default_target
+  changed_when: false
+
+- name: Boot to graphical target
+  ansible.builtin.command: systemctl set-default graphical.target
+  when: packages_default_target.stdout != "graphical.target"
+  changed_when: true
+
+# openSUSE starts the login screen through display-manager.service, which
+# by default points to display-manager-legacy.service. "systemctl enable
+# sddm" refuses to replace that link; --force swaps it to sddm.service.
+- name: Check which display manager starts at boot
+  ansible.builtin.stat:
+    path: /etc/systemd/system/display-manager.service
+  register: packages_dm_link
+
+- name: Set display manager  # noqa: command-instead-of-module (module has no --force)
+  ansible.builtin.command: systemctl enable --force {{ display_manager }}.service
+  when: >-
+    (packages_dm_link.stat.lnk_source | default(''))
+    != '/usr/lib/systemd/system/' ~ display_manager ~ '.service'
+  changed_when: true

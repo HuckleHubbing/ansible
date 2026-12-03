@@ -1,0 +1,2919 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tags>
+
+  <resource identifier="${gimp_data_dir}/brushes/Round.vbr" checksum="a7f02530d3bc7484c8f9240cbe9c65b1">
+    <tag>round</tag>
+  </resource>
+
+  <resource identifier="${gimp_data_dir}/brushes/Round-Fuzzy.vbr" checksum="f8cb2466841104a55e42afce4568d103">
+    <tag>fuzzy</tag>
+    <tag>round</tag>
+  </resource>
+
+  <resource identifier="internal:gimp-brush-clipboard-image//Clipboard Image" checksum="157dcef48665ab465439cfaf10d6feeb">
+  </resource>
+
+  <resource identifier="internal:gimp-brush-clipboard-mask//Clipboard Mask" checksum="157dcef48665ab465439cfaf10d6feeb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/1-pixel.vbr//1. Pixel" checksum="c84494b4a904a7c1a3548e564b073ca3">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Block-01.vbr//2. Block 01" checksum="11dc53930c1fb124f5502d3e2dba4c8e">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Block-02.vbr//2. Block 02" checksum="23b547a4b3ac156c4efba20bbb91a662">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Block-03.vbr//2. Block 03" checksum="678860176ea362c2d3db787b8b0710fa">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Hardness-025.vbr//2. Hardness 025" checksum="24f599a94c72395b1733a8cf64bf4527">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Hardness-050.vbr//2. Hardness 050" checksum="22550538bb856626930902cb0c398f74">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Hardness-075.vbr//2. Hardness 075" checksum="c196ef1b139d8f2744e6519c7a220cf1">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Hardness-100.vbr//2. Hardness 100" checksum="22b8f688f7cd7d6139c56dfc33b14bfd">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/Star.vbr//2. Star" checksum="fdd1163d5fdf7371df2dd7896e79231a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Acrylic-01.gih//Acrylic 01" checksum="9ec0779f4c84fb3d0844bcdb069c8e0a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Acrylic-02.gih//Acrylic 02" checksum="da0b21c73078882a59430ce68e8860b9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Acrylic-03.gih//Acrylic 03" checksum="46c0656093b556418dbcd24de48a2596">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Acrylic-04.gih//Acrylic 04" checksum="11311bde958533f3b7ada598af5c6d46">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Acrylic-05.gih//Acrylic 05 #2" checksum="50cfa85464d38b04c719770e045f4e3c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Legacy/confetti.gih//Animated Confetti" checksum="d136b60fdd9cf41693a485a329b32e95">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Bristles-01.gbr//Bristles 01" checksum="fdb59dabc3b9fc9716bd87cfe225ba3b">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Bristles-02.gbr//Bristles 02" checksum="6432476cb5cb5b5642433465e23f7402">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Bristles-03.gbr//Bristles 03" checksum="6162ce91b1218ec8f0f98bfab930d5bf">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Cell-01.gbr//Cell 01" checksum="4814485c0f5974fa193eb15f710c3d1c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Cell-02.gbr//Cell 02" checksum="e5ce74dd25bdd3fc05ab8d930c6f9e44">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Chalk-01.gih//Chalk 01" checksum="832186dc1b71adbcb2f1a6ba08ce302f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Chalk-02.gih//Chalk 02" checksum="27729bcad9c20129add5833bfcba2da8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Chalk-03.gih//Chalk 03" checksum="6d195118ceb4102d508eb3faedcf6dcc">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Charcoal-01.gbr//Charcoal 01" checksum="1cd3f9664c688103f0b230299dcf6987">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Charcoal-02.gbr//Charcoal 02" checksum="e77611c1661ab0d3bf4503d3238a5644">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Charcoal-03.gih//Charcoal 03" checksum="2be01e62b00a1c1fdc13aa92a7a91a6a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Legacy/confetti.gbr//Confetti" checksum="ba5a4759cb321b81e232bba3f33dce76">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Fun/GEGL-goat.gih//GEGL goat" checksum="7a80114d08663b04b3825b92db7e98c4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Grass.gih//Grass" checksum="81d3c86640806e7ad40f5e0c93d941ef">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Splatters/Grunge-01.gih//Grunge 01" checksum="c9997d3cd91fccddfac507856b7dc17b">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Hatch-Pen-01.gbr//Hatch Pen 01" checksum="97bc16ea1390946dc8f2c626294af921">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Oils-01.gbr//Oils 01" checksum="31ae0d62365e54402dcfe80784c6d691">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Oils-02.gbr//Oils 02" checksum="21f2ec5f7d414a2f3fffa97752675f55">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Media/Oils-03.gbr//Oils 03" checksum="0128fe2fd4bdf5894c52c787f742b587">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Pencil-01.gih//Pencil 01" checksum="775f1ee9e24fd5b71433472a5bf168ef">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Pencil-02.gih//Pencil 02" checksum="1f5cae22c8f8d30e027ade099c69d34c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Pencil-03.gih//Pencil 03" checksum="60089770c393b8f84c0b1238b2d818cc">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Sketch/Pencil-Scratch.gbr//Pencil Scratch" checksum="4213a17b290fd39a5c6c72d75b1aa4ac">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Basic/pixel.gbr//Pixel (1x1 square)" checksum="ce0705096e61dc0645b2c13a122d8e8f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Smoke.gbr//Smoke" checksum="eb1577def9f3a209b3457a9c99333dd9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Splatters/Sparks-Hose.gih//Sparks" checksum="50faf43769ea9c6986fa38839e348b77">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Splatters/Splats-01.gih//Splats 01" checksum="5ce135cbb844ce745db15150c15acde9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Splatters/Splats-02.gih//Splats 02" checksum="e2352e2b26137b13161a859209e89b95">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Splatters/Sponge-01.gbr//Sponge 01" checksum="355cc39ffe2d0fb382a51eb0a806f2bb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Splatters/Sponge-02.gbr//Sponge 02" checksum="4c0798a6621eef155dc86a79fe5df810">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Stone-Work-01.gih//Stone Work 01" checksum="8f1a964051f81e166def5b00fce15e27">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Texture-01.gbr//Texture 01" checksum="6c41a55e3cfaf5dc03988f05be6106f8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Texture-02.gbr//Texture 02" checksum="a2459f434c81d8eefeb063c005db9d80">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Texture-Hose-01.gih//Texture Hose 01" checksum="c36845a56879e601fbfeada31f5b414b">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Texture-Hose-02.gih//Texture Hose 02" checksum="bfd5be7b42a28d038930f1aef897320d">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Texture-Hose-03.gih//Texture Hose 03" checksum="d2818e2a9346edf7c76aeea5a215f5ca">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Vegetation-01.gbr//Vegetation 01" checksum="5f180b3d17ee11a9367489f2a597a451">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Texture/Vegetation-02.gih//Vegetation 02" checksum="6ce358a6a63479e729469f64bc77e361">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Legacy/vine.gih//Vine" checksum="3963e1de9cf5ead1f8cb6332b9351c6f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Fun/Wilber.gih//Wilber" checksum="1525d51a45fc9c0fea1cc1a0bf4d5b2a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/brushes/Fun/pepper.gbr//z Pepper" checksum="de818baf36685bdd260055a3e0204d57">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic-Dynamics.gdyn//Basic Dynamics" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Basic-Simple.gdyn//Basic Simple" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Color-From-Gradient.gdyn//Color From Gradient" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/FX/Confetti.gdyn//Confetti" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Dynamics-Random.gdyn//Dynamics Random" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Fade-Tapering.gdyn//Fade Tapering" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Negative-Size-Pressure.gdyn//Negative Size Pressure" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Pencil-Generic.gdyn//Pencil Generic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Pencil-Shader.gdyn//Pencil Shader" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Pen-Generic.gdyn//Pen Generic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/FX/Perspective.gdyn//Perspective" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Pressure-Opacity.gdyn//Pressure Opacity" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Basic/Pressure-Size.gdyn//Pressure Size" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Random-Color.gdyn//Random Color" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/FX/Speed_Size_Opacity.gdyn//Speed Size Opacity" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Tilt-Angle.gdyn//Tilt Angle" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Track-Direction.gdyn//Track Direction" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/dynamics/Velocity-Tapering.gdyn//Velocity Tapering" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-pattern-clipboard-image//Clipboard Image" checksum="eff9598f9f61c1dc78d842f1798c2ab8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/3dgreen.pat//3D Green" checksum="00052731f14a5bc614daece969b368bc">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/amethyst.pat//Amethyst" checksum="ac004a0215ba837c01964226611635c0">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/blue.pat//Big Blue" checksum="9505c5e2df62d486dfd110eb08d9c022">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/bluegrid.pat//Blue Grid" checksum="3ae3c2b4b499381174ccf8a49b8c205f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/bluesquares.pat//Blue Squares" checksum="6ae618f4f9833a1030fbf58c149c7241">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/blueweb.pat//Blue Web" checksum="b737ccf05a59c87cd120cc7a017224e7">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/brick.pat//Bricks" checksum="1f241d71810da697b596525c50054ee7">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Fabric/burlap.pat//Burlap" checksum="6046ce5617773e56cbc602842cd55124">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/burlwood.pat//Burlwood" checksum="3362a830595ec24c532d25fca6e82841">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Food/choc_swirl.pat//Chocolate Swirl" checksum="8f00b531d09279a0f7aa0c3208e26206">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/corkboard.pat//Cork board" checksum="e0e344790d5425d5afe695b9b67b9a51">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/cracked.pat//Crack" checksum="31e59d7417cb4ef2dddd53cf2e136b2d">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/Craters.pat//Craters" checksum="6286edd005a095e1d20209bd8c63c130">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Paper/crinklepaper.pat//Crinkled Paper" checksum="b53d9e73d9c352e6cc4c94be921ba4d2">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/ground1.pat//Dried mud" checksum="00f690561e89d65d4b1257f0823b9977">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Water/electric.pat//Electric Blue" checksum="c81aa3894d24289215497524598da855">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/fibers.pat//Fibers" checksum="2830a6fc5f66e85493efedb4d4c6a84c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/granite1.pat//Granite #1" checksum="c6220b4ee84951282053d96da7c0df91">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Water/ice.pat//Ice" checksum="3248a69c033c15e46356a9ecb996c652">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Food/java.pat//Java" checksum="e66740db4790b501508b84b780a4158b">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Animal/leather.pat//Leather" checksum="18fae1b0cb726162fda4c8a850ce6665">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Animal/leopard.pat//Leopard" checksum="e8518a613d2df2bfa1ce16c6f19380c0">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Sky/lightning.pat//Lightning" checksum="e53b923bdeccd742866cc836127b53cb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Plant/leaves.pat//Maple Leaves" checksum="991d0263a630f7d9379f3181cc5cf4dd">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/marble1.pat//Marble #1" checksum="7cca1d947b97e995440affa1a70e7afb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/marble2.pat//Marble #2" checksum="b703250ff7bf9a13e0bf1cc7b951e8b4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/marble3.pat//Marble #3" checksum="188e4483a8ad8d7adad18cb7475f2d4c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/nops.pat//Nops" checksum="8e398be1aaa1b1ac6392ebb5a8dd5831">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/Moonfoot.pat//One Small Step..." checksum="690271aaafee910dfc7b3fe2888c65cd">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Paper/paper.pat//Paper" checksum="460447543ed49484ecf388d14d123eb8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/parque1.pat//Parque #1" checksum="f7d5acd98b59f7830ea3b1afe92d29e6">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/parque2.pat//Parque #2" checksum="0b6e61665a81c96478faa1e4fe0af354">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/parque3.pat//Parque #3" checksum="a99fdcc9bc2814e7d51e05faeb07ec85">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/pastel.pat//Pastel Stuff" checksum="9173341213573b8c87467733c34078ba">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/pine.pat//Pine" checksum="52fc540af9e485c532b96f3b2724ad74">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/wood2.pat//Pine?" checksum="615a4ea243b717b73605569459aed362">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/pink_marble.pat//Pink Marble" checksum="51a9ca43d2baf5243cb79d8a2f4db20f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Water/pool.pat//Pool Bottom" checksum="b4f48469ab59632276d2b4d9af9dbde8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/qube1.pat//Qbert" checksum="3b96b82e490bea730e17dd752ffb7bc9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Water/rain.pat//Rain" checksum="8babfb520276b39f918aa059ca1594be">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/recessed.pat//recessed" checksum="2743a836d39c547e0d83de27bffb45c1">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/redcube.pat//Red Cubes" checksum="f64dee0efbc2fa301d7b4f3903a68308">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/rock.pat//Rocks" checksum="93bc028e503811f0908f4de70681b733">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Sky/sky.pat//Sky" checksum="78ffe7ed45f4cd89859a653debebc84c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/slate.pat//Slate" checksum="fb10d3127362b61330e77ced0edddd7e">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/sm_squares.pat//Small Squares" checksum="4ba7d3135d74ec48bca8ee42c9645866">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Sky/starfield.pat//Starfield" checksum="b21a6bc688e62e02d16150fd5c2a3afe">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/stone33.pat//Stone" checksum="002ee5669bd46d09a642853bfd3a543f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/Stripes2px.pat//Stripes" checksum="7a5292735452fc15bf789fa3ea064ad2">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/Stripes1px.pat//Stripes Fine" checksum="7343d6b31434a2e736de3c5ab5197424">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Stone/terra.pat//Terra" checksum="45c52055d10cc53a7a280777e6b76382">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/bark.pat//Tree Bark" checksum="3d9dffc8833fe742b90c1a1f2f87e76c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/walnut.pat//Walnut" checksum="56b154ad68b400a4b62c62f314e278d4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Legacy/warning.pat//Warning!" checksum="bacf4a9e22fb7e97d705739ebf1aa205">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/wood5.pat//Wood" checksum="9a3b13cfc2d4a3b18bd7754506fe9ac6">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/wood3.pat//Wood #1" checksum="08109cffa79e14773e39e2390af5bc40">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/wood4.pat//Wood #2" checksum="2040255fdf70572e7d79395a7b191dd6">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/patterns/Wood/wood1.pat//Wood of some sort" checksum="0c055f250ddbccc1b32d05f8c0ad7012">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-custom//Custom" checksum="9eedd2d45ef48d61ad5ecc9b85729c00">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-fg-bg-hsv-ccw//FG to BG (HSV Counter-Clockwise)" checksum="3172a6059d6a03413a22b5228e3ee0d5">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-fg-bg-hsv-cw//FG to BG (HSV Clockwise Hue)" checksum="5e4e38df5d2fd2e004f5cad181dca4ee">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-fg-bg-rgb//FG to BG (RGB)" checksum="885c2d63e957cf7fc63fc5312fa84346">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-fg-bg-rgb-hardedge//FG to BG (Hard Edge)" checksum="b48050f9bf83a918f04735ae5a6497eb">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-fg-transparent//FG to Transparent" checksum="f3d0f8a64d4d9a9c16c7acc86bb58a30">
+  </resource>
+
+  <resource identifier="internal:gimp-gradient-fg-transparent-hardedge//FG to Transparent (Hard Edge)" checksum="593f8e23ba6f9d0ddda44f2e94c83c21">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Abstract_1.ggr//Abstract 1" checksum="37f6c3b6886fcbd6d7068d97088b3d1b">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Abstract_2.ggr//Abstract 2" checksum="6bc92aebefbdf9b48ad53de69af9f3be">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Abstract_3.ggr//Abstract 3" checksum="c4fed8acbfeaa8195d88e6639be42019">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Aneurism.ggr//Aneurism" checksum="c673d4ac70eb6b86d8108063517e531d">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Blinds.ggr//Blinds" checksum="3771f55218949353c3c5b31d5024979c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Blue_Green.ggr//Blue Green" checksum="921bfc681490bc05269412f2bd8ab916">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Browns.ggr//Browns" checksum="7b13aff6d451b3e1ab663a7b77b9bcee">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Brushed_Aluminium.ggr//Brushed Aluminium" checksum="ddb116cb93ab426ad8023243c7b173a0">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Burning_Paper.ggr//Burning Paper" checksum="bbdee58c25519232b985516518f84a77">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Burning_Transparency.ggr//Burning Transparency" checksum="fb4fc8ea87273b5e229035770b518121">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Caribbean_Blues.ggr//Caribbean Blues" checksum="b0b6591db703061ca1a61680ce00222e">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/CD.ggr//CD" checksum="323b34116c0727d61024619b864e48cf">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/CD_Half.ggr//CD Half" checksum="7f43fa0babcd95918e1cb27cd40b6cd4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Coffee.ggr//Coffee" checksum="9449771edbcbaee6fe8d3dd7bb165de0">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Cold_Steel.ggr//Cold Steel" checksum="7a8bd4899ef8f883d10ad9a48fd805dd">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Cold_Steel_2.ggr//Cold Steel 2" checksum="1967d770cd03fb54e07969dd52244f93">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Crown_molding.ggr//Crown Molding" checksum="90b4de4d7aace60e5bcd2fd07876a176">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Dark_1.ggr//Dark 1" checksum="c8d0e28a59b778a0ff381df64cb33846">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Deep_Sea.ggr//Deep Sea" checksum="f7d78a6ff8412942e090b80eee55130f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Default.ggr//Default" checksum="8aabd3a747c938ebdb9e72fba5d1bfe7">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Glow_Angular_1.ggr//Flare Glow Angular 1" checksum="2520989cbdc7edf024b7048002933f83">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Glow_Radial_1.ggr//Flare Glow Radial 1" checksum="55109f3539d019006f93b117a292f663">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Glow_Radial_2.ggr//Flare Glow Radial 2" checksum="77ed4511877fcf943d4a228158d5c3b3">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Glow_Radial_3.ggr//Flare Glow Radial 3" checksum="8e768aa0291c7618e15b460f6c013e1f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Glow_Radial_4.ggr//Flare Glow Radial 4" checksum="24692923a8cd6a4d26f1c0e7eb32aef3">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Radial_101.ggr//Flare Radial 101" checksum="f89e289222d4634fbc85adf0b5e89165">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Radial_102.ggr//Flare Radial 102" checksum="c2ce01249992731fda531fd9f1e0ae2a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Radial_103.ggr//Flare Radial 103" checksum="89b54d2d0b9484cb3e6d5fe9db1ce8bd">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Rays_Radial_1.ggr//Flare Rays Radial 1" checksum="ce69d1bb82ebd011978c063ef7066fcb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Rays_Radial_2.ggr//Flare Rays Radial 2" checksum="c2d490780fbb201535cecc98307057eb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Rays_Size_1.ggr//Flare Rays Size 1" checksum="c005982fc526a6314bb299540839e6a5">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Flare_Sizefac_101.ggr//Flare Sizefac 101" checksum="ccb12631ef7ec10b961a561531633035">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Four_bars.ggr//Four Bars" checksum="a5864471f47d4c08591c6f31d270d905">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Full_saturation_spectrum_CCW.ggr//Full Saturation Spectrum CCW" checksum="d03feed5d1aa8bac751cc514c9714172">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Full_saturation_spectrum_CW.ggr//Full Saturation Spectrum CW" checksum="5c33486108a4d119cfe5a532e207cc22">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Golden.ggr//Golden" checksum="b9e1389c424667747f25c7619d2bc9a9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Greens.ggr//Greens" checksum="f4bdc063159bd5f9f88a491d65f48f76">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Horizon_1.ggr//Horizon 1" checksum="45daca86669b3cbbff7641149e076647">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Horizon_2.ggr//Horizon 2" checksum="6f4e9648f025618e7ff869ed6856e28d">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Incandescent.ggr//Incandescent" checksum="8b24614a2cc71e2b83101236d97fd21f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Land_1.ggr//Land 1" checksum="e8031d5323708fdeb871e8e896159e4c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Land_and_Sea.ggr//Land and Sea" checksum="7f7c214c93387d41b0ac5e8971f106e8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Metallic_Something.ggr//Metallic Something" checksum="14833e3479d14857750e607e31945ebb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Nauseating_Headache.ggr//Nauseating Headache" checksum="63068d541b811f031d4f1f9982f256a4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Neon_Cyan.ggr//Neon Cyan" checksum="ff8364f9f04ce3dcddbd766140e983f9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Neon_Green.ggr//Neon Green" checksum="14d651cb4dfd85b7a3a9c02e1541ed9a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Neon_Yellow.ggr//Neon Yellow" checksum="1d153d5453370d1cde5358e55d7d99c3">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Pastel_Rainbow.ggr//Pastel Rainbow" checksum="02b2fda0ccbe4b57cf99db1fe9fe29c9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Pastels.ggr//Pastels" checksum="17b4383f50fa04d8cb1ab1495bc53dc8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Purples.ggr//Purples" checksum="114f9bdbb15b32d50d2bd92f7e9702fb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Radial_Eyeball_Blue.ggr//Radial Eyeball Blue" checksum="fca7a4ed79a916d02d7bccb3855043c2">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Radial_Eyeball_Brown.ggr//Radial Eyeball Brown" checksum="d29f115fd760b3f9ee5c0aa7a904fef6">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Radial_Eyeball_Green.ggr//Radial Eyeball Green" checksum="1b6c05b770ef94e0b89dd7de40bbca18">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Radial_Glow_1.ggr//Radial Glow 1" checksum="b3d8b9fcaa8ee26e63cb02d070b7455e">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Radial_Rainbow_Hoop.ggr//Radial Rainbow Hoop" checksum="8ad11b4427dd2fed829c1e43f075a7ba">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Rounded_edge.ggr//Rounded Edge" checksum="70dd4b135eb8b86be7c802b2d79ccfaa">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Shadows_1.ggr//Shadows 1" checksum="46c63e0cf4337ed6155c9ea1c402ed38">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Shadows_2.ggr//Shadows 2" checksum="1b7f10de2dec907ffc3868b2b74b4206">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Shadows_3.ggr//Shadows 3" checksum="cf795773249dc4cab0f55eaba867a338">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Skyline.ggr//Skyline" checksum="6024412abf20c290d03661334ac9f0f8">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Skyline_polluted.ggr//Skyline Polluted" checksum="33abef51da23c83f4777c9dcddc29b2c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Square_Wood_Frame.ggr//Square Wood Frame" checksum="2457614e065cac81d7457fb187ffecb4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Sunrise.ggr//Sunrise" checksum="5f6477daf1cc7e037f88ea3d536b09b7">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Three_bars_sin.ggr//Three Bars Sin" checksum="d1847cde35878cc86bf83a745edf0041">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Tropical_Colors.ggr//Tropical Colors" checksum="d7e98c3058022ba666b426a113f03d7a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Tube_Red.ggr//Tube Red" checksum="247e5ceb0d84aeeeb10dda45f2e857e2">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Wood_1.ggr//Wood 1" checksum="ee870b438eeb4803fe3149480d83a7a0">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Wood_2.ggr//Wood 2" checksum="5d64ee9ea06acf800c54d80982ddcf28">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Yellow_Contrast.ggr//Yellow Contrast" checksum="48ab2edc531dae7fd9398abb75ce2391">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/gradients/Yellow_Orange.ggr//Yellow Orange" checksum="c7f332150f1c1d8cb8100add34b0ef55">
+  </resource>
+
+  <resource identifier="internal:gimp-palette-color-history//Color History" checksum="2387c62e9e4e0011751c1ac8d92cc653">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Bears.gpl//Bears" checksum="4c2126ed67c4dfaf3316678e9f03eed9">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Bgold.gpl//Bgold" checksum="5b991003227f8224ebb2665cf070583d">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Blues.gpl//Blues" checksum="1d0dd51c746f445713df0e865490de6a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Borders.gpl//Borders" checksum="0689a232a0822af5dafb9145bd7f21c6">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Browns_And_Yellows.gpl//Browns And Yellows" checksum="ee3ebb5f26c6d5d818cef68dbd7b10b6">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Caramel.gpl//Caramel" checksum="ae61f3b04fd406df30efb33ad917b22f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Cascade.gpl//Cascade" checksum="fb6cf46f0fcb94c75d5f19ed987743ac">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/China.gpl//China" checksum="26d85d08daa3746f4eeceb67c4fc83c5">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Coldfire.gpl//Coldfire" checksum="f24034ff6c3726b5c9a63be19d3ec5bc">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Cool_Colors.gpl//Cool Colors" checksum="53f66fe14242cb64665f7c2481b17b92">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Cranes.gpl//Cranes" checksum="6abd678467dd5bcd9555f191afa2321b">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Dark_pastels.gpl//Dark pastels" checksum="fbbba834ff38d4367acb42e34c230e7a">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Default.gpl//Default" checksum="a41378d9d329df4b4627ac476fc386b5">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Ega.gpl//Ega" checksum="2a852d4f504ae7467355632dcd909c72">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Firecode.gpl//Firecode" checksum="a699d719d7bc948a6aa2cc3b880d7228">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Gold.gpl//Gold" checksum="fa449eb188a6ed4b50c78d0cf74d1826">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Grayblue.gpl//Grayblue" checksum="a4f4724cb1e37cfb0673219e9325472e">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Grays.gpl//Grays" checksum="fdbf411e6df1ed7df0a423f5e2554c58">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/GrayViolet.gpl//GrayViolet" checksum="e4e350af2a14207d3d4c6dbe4674add3">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Greens.gpl//Greens" checksum="807274deec4ebd8a9bfb97557bd105a0">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Hilite.gpl//Hilite" checksum="6ee19994da9dccc9d604db79b7a98928">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Khaki.gpl//Khaki" checksum="6d5ebdf2890aedad66ff9a9aaf12ca0c">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Lights.gpl//Lights" checksum="e8e6ba466a3ef2f40991bca50a25c971">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Muted.gpl//Muted" checksum="c73dd459ee4af30b2fa9868b29fd7ecc">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Named_Colors.gpl//Named Colors" checksum="b20574cc80e80894463d334bc840fddb">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/News3.gpl//News3" checksum="64b77e868a53cfdd115515feab27d78f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Op2.gpl//Op2" checksum="afd87553c49b79e29901c6f3653a7010">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/openSUSE.gpl//openSUSE" checksum="d0c6e58f424c698babceb56ab62ce958">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Paintjet.gpl//Paintjet" checksum="199775edd05887b55d87915239452af1">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Pastels.gpl//Pastels" checksum="6cb90e4604cf50d5c7ae8e53cb52926e">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Plasma.gpl//Plasma" checksum="44d915629f5708e56083bd08ef4835b4">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Reds.gpl//Reds" checksum="d0be7997099888715dcf426b0e83b9c3">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Reds_And_Purples.gpl//Reds And Purples" checksum="6188430de96059e0cce06c2b9a6a1d69">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Royal.gpl//Royal" checksum="3dbd33218cfff0d46e436d1c20d97742">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Tango.gpl//Tango Icon Theme" checksum="0c4c6265f24293b73a24c989541fa35f">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Topographic.gpl//Topographic" checksum="e2e2b23848b99a187731f89ef039bf75">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Visibone.gpl//Visibone" checksum="d7b49679c4b5f8c004781eff73bc834d">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Visibone_2.gpl//Visibone 2" checksum="c46e8c2fb946a3a0ba60c84585ba2587">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Volcano.gpl//Volcano" checksum="554a89da5187a43081e86b852cabaf53">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Warm_Colors.gpl//Warm Colors" checksum="39f92eedc5574516ecb68dedb8db16f5">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/palettes/Web.gpl//Web" checksum="fdd179fe43fbff824186fa61c55203bb">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Monospace//Monospace" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Monospace Bold//Monospace Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Monospace Bold Italic//Monospace Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Monospace Italic//Monospace Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Sans-serif//Sans-serif" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Sans-serif Bold//Sans-serif Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Sans-serif Bold Italic//Sans-serif Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Sans-serif Italic//Sans-serif Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Serif//Serif" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Serif Bold//Serif Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Serif Bold Italic//Serif Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="internal:gimp-font-standard-alias: Serif Italic//Serif Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaMono-Bold.ttf//Adwaita Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaMono-BoldItalic.ttf//Adwaita Mono Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaMono-Italic.ttf//Adwaita Mono Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaMono-Regular.ttf//Adwaita Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf//Adwaita Sans Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf//Adwaita Sans Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Black.ttf//Aptos Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Black-Italic.ttf//Aptos Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Bold.ttf//Aptos Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Bold-Italic.ttf//Aptos Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Display.ttf//Aptos Display" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Display-Bold.ttf//Aptos Display Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Display-Bold-Italic.ttf//Aptos Display Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Display-Italic.ttf//Aptos Display Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-ExtraBold.ttf//Aptos ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-ExtraBold-Italic.ttf//Aptos ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Italic.ttf//Aptos Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Light.ttf//Aptos Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Light-Italic.ttf//Aptos Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Mono-Bold.ttf//Aptos Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Mono-Bold-Italic.ttf//Aptos Mono Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Mono-Italic.ttf//Aptos Mono Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Mono.ttf//Aptos Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Narrow-Bold.ttf//Aptos Narrow Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Narrow-Bold-Italic.ttf//Aptos Narrow Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Narrow-Italic.ttf//Aptos Narrow Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Narrow.ttf//Aptos Narrow Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos.ttf//Aptos Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-SemiBold.ttf//Aptos SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-SemiBold-Italic.ttf//Aptos SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Serif-Bold.ttf//Aptos Serif Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Serif-Bold-Italic.ttf//Aptos Serif Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Serif-Italic.ttf//Aptos Serif Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/microsoft-aptos/Aptos-Serif.ttf//Aptos Serif Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Cantarell-VF.otf//Cantarell Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Cantarell-VF.otf//Cantarell Extra Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Cantarell-VF.otf//Cantarell Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Cantarell-VF.otf//Cantarell Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Cantarell-VF.otf//Cantarell Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Carlito-Bold.ttf//Carlito Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Carlito-BoldItalic.ttf//Carlito Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Carlito-Italic.ttf//Carlito Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/Carlito-Regular.ttf//Carlito Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuMathTeXGyre.ttf//DejaVu Math TeX Gyre Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSans-Bold.ttf//DejaVu Sans Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSans-BoldOblique.ttf//DejaVu Sans Bold Oblique" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSans.ttf//DejaVu Sans Book" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansCondensed.ttf//DejaVu Sans Condensed" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansCondensed-Bold.ttf//DejaVu Sans Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansCondensed-BoldOblique.ttf//DejaVu Sans Condensed Bold Oblique" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansCondensed-Oblique.ttf//DejaVu Sans Condensed Oblique" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSans-ExtraLight.ttf//DejaVu Sans ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansMono-Bold.ttf//DejaVu Sans Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansMono-BoldOblique.ttf//DejaVu Sans Mono Bold Oblique" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansMono.ttf//DejaVu Sans Mono Book" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSansMono-Oblique.ttf//DejaVu Sans Mono Oblique" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSans-Oblique.ttf//DejaVu Sans Oblique" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerif-Bold.ttf//DejaVu Serif Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerif-BoldItalic.ttf//DejaVu Serif Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerif.ttf//DejaVu Serif Book" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerifCondensed.ttf//DejaVu Serif Condensed" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerifCondensed-Bold.ttf//DejaVu Serif Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerifCondensed-BoldItalic.ttf//DejaVu Serif Condensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerifCondensed-Italic.ttf//DejaVu Serif Condensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/DejaVuSerif-Italic.ttf//DejaVu Serif Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraMono-Bold.otf//Fira Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraMono-Medium.otf//Fira Mono Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraMono-Regular.otf//Fira Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Bold.otf//Fira Sans Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-BoldItalic.otf//Fira Sans Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Book.otf//Fira Sans Book" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-BookItalic.otf//Fira Sans Book Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Bold.otf//Fira Sans Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-BoldItalic.otf//Fira Sans Condensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Book.otf//Fira Sans Condensed Book" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-BookItalic.otf//Fira Sans Condensed Book Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Eight.otf//Fira Sans Condensed Eight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-EightItalic.otf//Fira Sans Condensed Eight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-ExtraBold.otf//Fira Sans Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-ExtraboldItalic.otf//Fira Sans Condensed Extrabold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-ExtraLight.otf//Fira Sans Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-ExtraLightItalic.otf//Fira Sans Condensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Four.otf//Fira Sans Condensed Four" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-FourItalic.otf//Fira Sans Condensed Four Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Hair.otf//Fira Sans Condensed Hair" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-HairItalic.otf//Fira Sans Condensed Hair Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Heavy.otf//Fira Sans Condensed Heavy" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-HeavyItalic.otf//Fira Sans Condensed Heavy Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Italic.otf//Fira Sans Condensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Light.otf//Fira Sans Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-LightItalic.otf//Fira Sans Condensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Medium.otf//Fira Sans Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-MediumItalic.otf//Fira Sans Condensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Regular.otf//Fira Sans Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-SemiBold.otf//Fira Sans Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-SemiboldItalic.otf//Fira Sans Condensed Semibold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Thin.otf//Fira Sans Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-ThinItalic.otf//Fira Sans Condensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Two.otf//Fira Sans Condensed Two" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-TwoItalic.otf//Fira Sans Condensed Two Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-Ultra.otf//Fira Sans Condensed Ultra" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-UltraItalic.otf//Fira Sans Condensed Ultra Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-UltraLight.otf//Fira Sans Condensed UltraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSansCondensed-UltraLightItalic.otf//Fira Sans Condensed UltraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Eight.otf//Fira Sans Eight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-EightItalic.otf//Fira Sans Eight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-ExtraBold.otf//Fira Sans ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-ExtraBoldItalic.otf//Fira Sans ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-ExtraLight.otf//Fira Sans ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-ExtraLightItalic.otf//Fira Sans ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Four.otf//Fira Sans Four" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-FourItalic.otf//Fira Sans Four Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Hair.otf//Fira Sans Hair" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-HairItalic.otf//Fira Sans Hair Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Heavy.otf//Fira Sans Heavy" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-HeavyItalic.otf//Fira Sans Heavy Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Italic.otf//Fira Sans Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Light.otf//Fira Sans Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-LightItalic.otf//Fira Sans Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Medium.otf//Fira Sans Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-MediumItalic.otf//Fira Sans Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Regular.otf//Fira Sans Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-SemiBold.otf//Fira Sans SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-SemiBoldItalic.otf//Fira Sans SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Thin.otf//Fira Sans Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-ThinItalic.otf//Fira Sans Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Two.otf//Fira Sans Two" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-TwoItalic.otf//Fira Sans Two Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-Ultra.otf//Fira Sans Ultra" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-UltraItalic.otf//Fira Sans Ultra Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-UltraLight.otf//Fira Sans UltraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/FiraSans-UltraLightItalic.otf//Fira Sans UltraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFont-Bold.ttf//Hack Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFont-BoldItalic.ttf//Hack Nerd Font Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFont-Italic.ttf//Hack Nerd Font Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontMono-Bold.ttf//Hack Nerd Font Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontMono-BoldItalic.ttf//Hack Nerd Font Mono Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontMono-Italic.ttf//Hack Nerd Font Mono Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontMono-Regular.ttf//Hack Nerd Font Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontPropo-Bold.ttf//Hack Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontPropo-BoldItalic.ttf//Hack Nerd Font Propo Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontPropo-Italic.ttf//Hack Nerd Font Propo Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFontPropo-Regular.ttf//Hack Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/hack-nerd/HackNerdFont-Regular.ttf//Hack Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationMono-Bold.ttf//Liberation Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationMono-BoldItalic.ttf//Liberation Mono Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationMono-Italic.ttf//Liberation Mono Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationMono-Regular.ttf//Liberation Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSans-Bold.ttf//Liberation Sans Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSans-BoldItalic.ttf//Liberation Sans Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSans-Italic.ttf//Liberation Sans Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSans-Regular.ttf//Liberation Sans Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSerif-Bold.ttf//Liberation Serif Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSerif-BoldItalic.ttf//Liberation Serif Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSerif-Italic.ttf//Liberation Serif Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/LiberationSerif-Regular.ttf//Liberation Serif Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/NotoColorEmoji.ttf//Noto Color Emoji Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoMonoNerdFontMono-Regular.ttf//NotoMono Nerd Font Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoMonoNerdFontPropo-Regular.ttf//NotoMono Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoMonoNerdFont-Regular.ttf//NotoMono Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-Black.ttf//NotoSansM Nerd Font Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-Bold.ttf//NotoSansM Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedBlack.ttf//NotoSansM Nerd Font Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedBold.ttf//NotoSansM Nerd Font Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedExtraBold.ttf//NotoSansM Nerd Font Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedExtraLight.ttf//NotoSansM Nerd Font Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedLight.ttf//NotoSansM Nerd Font Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedMedium.ttf//NotoSansM Nerd Font Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedRegular.ttf//NotoSansM Nerd Font Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedSemiBold.ttf//NotoSansM Nerd Font Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-CondensedThin.ttf//NotoSansM Nerd Font Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraBold.ttf//NotoSansM Nerd Font ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedBlack.ttf//NotoSansM Nerd Font ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedBold.ttf//NotoSansM Nerd Font ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedExtraBold.ttf//NotoSansM Nerd Font ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedExtraLight.ttf//NotoSansM Nerd Font ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedLight.ttf//NotoSansM Nerd Font ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedMedium.ttf//NotoSansM Nerd Font ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedRegular.ttf//NotoSansM Nerd Font ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedSemiBold.ttf//NotoSansM Nerd Font ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraCondensedThin.ttf//NotoSansM Nerd Font ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-ExtraLight.ttf//NotoSansM Nerd Font ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-Light.ttf//NotoSansM Nerd Font Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-Medium.ttf//NotoSansM Nerd Font Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-Black.ttf//NotoSansM Nerd Font Mono Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-Bold.ttf//NotoSansM Nerd Font Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedBlack.ttf//NotoSansM Nerd Font Mono Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedBold.ttf//NotoSansM Nerd Font Mono Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedExtraBold.ttf//NotoSansM Nerd Font Mono Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedExtraLight.ttf//NotoSansM Nerd Font Mono Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedLight.ttf//NotoSansM Nerd Font Mono Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedMedium.ttf//NotoSansM Nerd Font Mono Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedRegular.ttf//NotoSansM Nerd Font Mono Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedSemiBold.ttf//NotoSansM Nerd Font Mono Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-CondensedThin.ttf//NotoSansM Nerd Font Mono Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraBold.ttf//NotoSansM Nerd Font Mono ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedBlack.ttf//NotoSansM Nerd Font Mono ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedBold.ttf//NotoSansM Nerd Font Mono ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedExtraBold.ttf//NotoSansM Nerd Font Mono ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedExtraLight.ttf//NotoSansM Nerd Font Mono ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedLight.ttf//NotoSansM Nerd Font Mono ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedMedium.ttf//NotoSansM Nerd Font Mono ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedRegular.ttf//NotoSansM Nerd Font Mono ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedSemiBold.ttf//NotoSansM Nerd Font Mono ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraCondensedThin.ttf//NotoSansM Nerd Font Mono ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-ExtraLight.ttf//NotoSansM Nerd Font Mono ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-Light.ttf//NotoSansM Nerd Font Mono Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-Medium.ttf//NotoSansM Nerd Font Mono Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-Regular.ttf//NotoSansM Nerd Font Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiBold.ttf//NotoSansM Nerd Font Mono SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedBlack.ttf//NotoSansM Nerd Font Mono SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedBold.ttf//NotoSansM Nerd Font Mono SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedExtraBold.ttf//NotoSansM Nerd Font Mono SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedExtraLight.ttf//NotoSansM Nerd Font Mono SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedLight.ttf//NotoSansM Nerd Font Mono SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedMedium.ttf//NotoSansM Nerd Font Mono SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedRegular.ttf//NotoSansM Nerd Font Mono SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedSemiBold.ttf//NotoSansM Nerd Font Mono SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-SemiCondensedThin.ttf//NotoSansM Nerd Font Mono SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontMono-Thin.ttf//NotoSansM Nerd Font Mono Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-Black.ttf//NotoSansM Nerd Font Propo Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-Bold.ttf//NotoSansM Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedBlack.ttf//NotoSansM Nerd Font Propo Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedBold.ttf//NotoSansM Nerd Font Propo Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedExtraBold.ttf//NotoSansM Nerd Font Propo Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedExtraLight.ttf//NotoSansM Nerd Font Propo Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedLight.ttf//NotoSansM Nerd Font Propo Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedMedium.ttf//NotoSansM Nerd Font Propo Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedRegular.ttf//NotoSansM Nerd Font Propo Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedSemiBold.ttf//NotoSansM Nerd Font Propo Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-CondensedThin.ttf//NotoSansM Nerd Font Propo Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraBold.ttf//NotoSansM Nerd Font Propo ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedBlack.ttf//NotoSansM Nerd Font Propo ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedBold.ttf//NotoSansM Nerd Font Propo ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedExtraBold.ttf//NotoSansM Nerd Font Propo ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedExtraLight.ttf//NotoSansM Nerd Font Propo ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedLight.ttf//NotoSansM Nerd Font Propo ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedMedium.ttf//NotoSansM Nerd Font Propo ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedRegular.ttf//NotoSansM Nerd Font Propo ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedSemiBold.ttf//NotoSansM Nerd Font Propo ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraCondensedThin.ttf//NotoSansM Nerd Font Propo ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-ExtraLight.ttf//NotoSansM Nerd Font Propo ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-Light.ttf//NotoSansM Nerd Font Propo Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-Medium.ttf//NotoSansM Nerd Font Propo Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-Regular.ttf//NotoSansM Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiBold.ttf//NotoSansM Nerd Font Propo SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedBlack.ttf//NotoSansM Nerd Font Propo SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedBold.ttf//NotoSansM Nerd Font Propo SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedExtraBold.ttf//NotoSansM Nerd Font Propo SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedExtraLight.ttf//NotoSansM Nerd Font Propo SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedLight.ttf//NotoSansM Nerd Font Propo SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedMedium.ttf//NotoSansM Nerd Font Propo SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedRegular.ttf//NotoSansM Nerd Font Propo SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedSemiBold.ttf//NotoSansM Nerd Font Propo SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-SemiCondensedThin.ttf//NotoSansM Nerd Font Propo SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFontPropo-Thin.ttf//NotoSansM Nerd Font Propo Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-Regular.ttf//NotoSansM Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiBold.ttf//NotoSansM Nerd Font SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedBlack.ttf//NotoSansM Nerd Font SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedBold.ttf//NotoSansM Nerd Font SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedExtraBold.ttf//NotoSansM Nerd Font SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedExtraLight.ttf//NotoSansM Nerd Font SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedLight.ttf//NotoSansM Nerd Font SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedMedium.ttf//NotoSansM Nerd Font SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedRegular.ttf//NotoSansM Nerd Font SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedSemiBold.ttf//NotoSansM Nerd Font SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-SemiCondensedThin.ttf//NotoSansM Nerd Font SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansMNerdFont-Thin.ttf//NotoSansM Nerd Font Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Black.ttf//NotoSans Nerd Font Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-BlackItalic.ttf//NotoSans Nerd Font Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Bold.ttf//NotoSans Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-BoldItalic.ttf//NotoSans Nerd Font Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedBlack.ttf//NotoSans Nerd Font Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedBlackItalic.ttf//NotoSans Nerd Font Condensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedBold.ttf//NotoSans Nerd Font Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedBoldItalic.ttf//NotoSans Nerd Font Condensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedExtraBold.ttf//NotoSans Nerd Font Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedExtraBoldItalic.ttf//NotoSans Nerd Font Condensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedExtraLight.ttf//NotoSans Nerd Font Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedExtraLightItalic.ttf//NotoSans Nerd Font Condensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedItalic.ttf//NotoSans Nerd Font Condensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedLight.ttf//NotoSans Nerd Font Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedLightItalic.ttf//NotoSans Nerd Font Condensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedMedium.ttf//NotoSans Nerd Font Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedMediumItalic.ttf//NotoSans Nerd Font Condensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedRegular.ttf//NotoSans Nerd Font Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedSemiBold.ttf//NotoSans Nerd Font Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedSemiBoldItalic.ttf//NotoSans Nerd Font Condensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedThin.ttf//NotoSans Nerd Font Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-CondensedThinItalic.ttf//NotoSans Nerd Font Condensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraBold.ttf//NotoSans Nerd Font ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraBoldItalic.ttf//NotoSans Nerd Font ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedBlack.ttf//NotoSans Nerd Font ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedBlackItalic.ttf//NotoSans Nerd Font ExtraCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedBold.ttf//NotoSans Nerd Font ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedBoldItalic.ttf//NotoSans Nerd Font ExtraCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedExtraBold.ttf//NotoSans Nerd Font ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedExtraBoldItalic.ttf//NotoSans Nerd Font ExtraCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedExtraLight.ttf//NotoSans Nerd Font ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedExtraLightItalic.ttf//NotoSans Nerd Font ExtraCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedItalic.ttf//NotoSans Nerd Font ExtraCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedLight.ttf//NotoSans Nerd Font ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedLightItalic.ttf//NotoSans Nerd Font ExtraCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedMedium.ttf//NotoSans Nerd Font ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedMediumItalic.ttf//NotoSans Nerd Font ExtraCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedRegular.ttf//NotoSans Nerd Font ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedSemiBold.ttf//NotoSans Nerd Font ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedSemiBoldItalic.ttf//NotoSans Nerd Font ExtraCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedThin.ttf//NotoSans Nerd Font ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraCondensedThinItalic.ttf//NotoSans Nerd Font ExtraCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraLight.ttf//NotoSans Nerd Font ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ExtraLightItalic.ttf//NotoSans Nerd Font ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Italic.ttf//NotoSans Nerd Font Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Light.ttf//NotoSans Nerd Font Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-LightItalic.ttf//NotoSans Nerd Font Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Medium.ttf//NotoSans Nerd Font Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-MediumItalic.ttf//NotoSans Nerd Font Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Black.ttf//NotoSans Nerd Font Propo Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-BlackItalic.ttf//NotoSans Nerd Font Propo Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Bold.ttf//NotoSans Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-BoldItalic.ttf//NotoSans Nerd Font Propo Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedBlack.ttf//NotoSans Nerd Font Propo Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedBlackItalic.ttf//NotoSans Nerd Font Propo Condensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedBold.ttf//NotoSans Nerd Font Propo Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedBoldItalic.ttf//NotoSans Nerd Font Propo Condensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedExtraBold.ttf//NotoSans Nerd Font Propo Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedExtraBoldItalic.ttf//NotoSans Nerd Font Propo Condensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedExtraLight.ttf//NotoSans Nerd Font Propo Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedExtraLightItalic.ttf//NotoSans Nerd Font Propo Condensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedItalic.ttf//NotoSans Nerd Font Propo Condensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedLight.ttf//NotoSans Nerd Font Propo Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedLightItalic.ttf//NotoSans Nerd Font Propo Condensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedMedium.ttf//NotoSans Nerd Font Propo Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedMediumItalic.ttf//NotoSans Nerd Font Propo Condensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedRegular.ttf//NotoSans Nerd Font Propo Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedSemiBold.ttf//NotoSans Nerd Font Propo Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedSemiBoldItalic.ttf//NotoSans Nerd Font Propo Condensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedThin.ttf//NotoSans Nerd Font Propo Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-CondensedThinItalic.ttf//NotoSans Nerd Font Propo Condensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraBold.ttf//NotoSans Nerd Font Propo ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraBoldItalic.ttf//NotoSans Nerd Font Propo ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedBlack.ttf//NotoSans Nerd Font Propo ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedBlackItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedBold.ttf//NotoSans Nerd Font Propo ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedBoldItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedExtraBold.ttf//NotoSans Nerd Font Propo ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedExtraBoldItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedExtraLight.ttf//NotoSans Nerd Font Propo ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedExtraLightItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedLight.ttf//NotoSans Nerd Font Propo ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedLightItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedMedium.ttf//NotoSans Nerd Font Propo ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedMediumItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedRegular.ttf//NotoSans Nerd Font Propo ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedSemiBold.ttf//NotoSans Nerd Font Propo ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedSemiBoldItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedThin.ttf//NotoSans Nerd Font Propo ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraCondensedThinItalic.ttf//NotoSans Nerd Font Propo ExtraCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraLight.ttf//NotoSans Nerd Font Propo ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ExtraLightItalic.ttf//NotoSans Nerd Font Propo ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Italic.ttf//NotoSans Nerd Font Propo Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Light.ttf//NotoSans Nerd Font Propo Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-LightItalic.ttf//NotoSans Nerd Font Propo Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Medium.ttf//NotoSans Nerd Font Propo Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-MediumItalic.ttf//NotoSans Nerd Font Propo Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Regular.ttf//NotoSans Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiBold.ttf//NotoSans Nerd Font Propo SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiBoldItalic.ttf//NotoSans Nerd Font Propo SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedBlack.ttf//NotoSans Nerd Font Propo SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedBlackItalic.ttf//NotoSans Nerd Font Propo SemiCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedBold.ttf//NotoSans Nerd Font Propo SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedBoldItalic.ttf//NotoSans Nerd Font Propo SemiCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedExtraBold.ttf//NotoSans Nerd Font Propo SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedExtraBoldItalic.ttf//NotoSans Nerd Font Propo SemiCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedExtraLight.ttf//NotoSans Nerd Font Propo SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedExtraLightItalic.ttf//NotoSans Nerd Font Propo SemiCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedItalic.ttf//NotoSans Nerd Font Propo SemiCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedLight.ttf//NotoSans Nerd Font Propo SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedLightItalic.ttf//NotoSans Nerd Font Propo SemiCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedMedium.ttf//NotoSans Nerd Font Propo SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedMediumItalic.ttf//NotoSans Nerd Font Propo SemiCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedRegular.ttf//NotoSans Nerd Font Propo SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedSemiBold.ttf//NotoSans Nerd Font Propo SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedSemiBoldItalic.ttf//NotoSans Nerd Font Propo SemiCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedThin.ttf//NotoSans Nerd Font Propo SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-SemiCondensedThinItalic.ttf//NotoSans Nerd Font Propo SemiCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-Thin.ttf//NotoSans Nerd Font Propo Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFontPropo-ThinItalic.ttf//NotoSans Nerd Font Propo Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Regular.ttf//NotoSans Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiBold.ttf//NotoSans Nerd Font SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiBoldItalic.ttf//NotoSans Nerd Font SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedBlack.ttf//NotoSans Nerd Font SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedBlackItalic.ttf//NotoSans Nerd Font SemiCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedBold.ttf//NotoSans Nerd Font SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedBoldItalic.ttf//NotoSans Nerd Font SemiCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedExtraBold.ttf//NotoSans Nerd Font SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedExtraBoldItalic.ttf//NotoSans Nerd Font SemiCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedExtraLight.ttf//NotoSans Nerd Font SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedExtraLightItalic.ttf//NotoSans Nerd Font SemiCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedItalic.ttf//NotoSans Nerd Font SemiCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedLight.ttf//NotoSans Nerd Font SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedLightItalic.ttf//NotoSans Nerd Font SemiCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedMedium.ttf//NotoSans Nerd Font SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedMediumItalic.ttf//NotoSans Nerd Font SemiCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedRegular.ttf//NotoSans Nerd Font SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedSemiBold.ttf//NotoSans Nerd Font SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedSemiBoldItalic.ttf//NotoSans Nerd Font SemiCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedThin.ttf//NotoSans Nerd Font SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-SemiCondensedThinItalic.ttf//NotoSans Nerd Font SemiCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-Thin.ttf//NotoSans Nerd Font Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSansNerdFont-ThinItalic.ttf//NotoSans Nerd Font Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Black.ttf//NotoSerif Nerd Font Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-BlackItalic.ttf//NotoSerif Nerd Font Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Bold.ttf//NotoSerif Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-BoldItalic.ttf//NotoSerif Nerd Font Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedBlack.ttf//NotoSerif Nerd Font Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedBlackItalic.ttf//NotoSerif Nerd Font Condensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedBold.ttf//NotoSerif Nerd Font Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedBoldItalic.ttf//NotoSerif Nerd Font Condensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedExtraBold.ttf//NotoSerif Nerd Font Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedExtraBoldItalic.ttf//NotoSerif Nerd Font Condensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedExtraLight.ttf//NotoSerif Nerd Font Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedExtraLightItalic.ttf//NotoSerif Nerd Font Condensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedItalic.ttf//NotoSerif Nerd Font Condensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedLight.ttf//NotoSerif Nerd Font Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedLightItalic.ttf//NotoSerif Nerd Font Condensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedMedium.ttf//NotoSerif Nerd Font Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedMediumItalic.ttf//NotoSerif Nerd Font Condensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedRegular.ttf//NotoSerif Nerd Font Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedSemiBold.ttf//NotoSerif Nerd Font Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedSemiBoldItalic.ttf//NotoSerif Nerd Font Condensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedThin.ttf//NotoSerif Nerd Font Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-CondensedThinItalic.ttf//NotoSerif Nerd Font Condensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraBold.ttf//NotoSerif Nerd Font ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraBoldItalic.ttf//NotoSerif Nerd Font ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedBlack.ttf//NotoSerif Nerd Font ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedBlackItalic.ttf//NotoSerif Nerd Font ExtraCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedBold.ttf//NotoSerif Nerd Font ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedBoldItalic.ttf//NotoSerif Nerd Font ExtraCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedExtraBold.ttf//NotoSerif Nerd Font ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedExtraBoldItalic.ttf//NotoSerif Nerd Font ExtraCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedExtraLight.ttf//NotoSerif Nerd Font ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedExtraLightItalic.ttf//NotoSerif Nerd Font ExtraCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedItalic.ttf//NotoSerif Nerd Font ExtraCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedLight.ttf//NotoSerif Nerd Font ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedLightItalic.ttf//NotoSerif Nerd Font ExtraCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedMedium.ttf//NotoSerif Nerd Font ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedMediumItalic.ttf//NotoSerif Nerd Font ExtraCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedRegular.ttf//NotoSerif Nerd Font ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedSemiBold.ttf//NotoSerif Nerd Font ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedSemiBoldItalic.ttf//NotoSerif Nerd Font ExtraCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedThin.ttf//NotoSerif Nerd Font ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraCondensedThinItalic.ttf//NotoSerif Nerd Font ExtraCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraLight.ttf//NotoSerif Nerd Font ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ExtraLightItalic.ttf//NotoSerif Nerd Font ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Italic.ttf//NotoSerif Nerd Font Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Light.ttf//NotoSerif Nerd Font Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-LightItalic.ttf//NotoSerif Nerd Font Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Medium.ttf//NotoSerif Nerd Font Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-MediumItalic.ttf//NotoSerif Nerd Font Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Black.ttf//NotoSerif Nerd Font Propo Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-BlackItalic.ttf//NotoSerif Nerd Font Propo Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Bold.ttf//NotoSerif Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-BoldItalic.ttf//NotoSerif Nerd Font Propo Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedBlack.ttf//NotoSerif Nerd Font Propo Condensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedBlackItalic.ttf//NotoSerif Nerd Font Propo Condensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedBold.ttf//NotoSerif Nerd Font Propo Condensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedBoldItalic.ttf//NotoSerif Nerd Font Propo Condensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedExtraBold.ttf//NotoSerif Nerd Font Propo Condensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedExtraBoldItalic.ttf//NotoSerif Nerd Font Propo Condensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedExtraLight.ttf//NotoSerif Nerd Font Propo Condensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedExtraLightItalic.ttf//NotoSerif Nerd Font Propo Condensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedItalic.ttf//NotoSerif Nerd Font Propo Condensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedLight.ttf//NotoSerif Nerd Font Propo Condensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedLightItalic.ttf//NotoSerif Nerd Font Propo Condensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedMedium.ttf//NotoSerif Nerd Font Propo Condensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedMediumItalic.ttf//NotoSerif Nerd Font Propo Condensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedRegular.ttf//NotoSerif Nerd Font Propo Condensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedSemiBold.ttf//NotoSerif Nerd Font Propo Condensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedSemiBoldItalic.ttf//NotoSerif Nerd Font Propo Condensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedThin.ttf//NotoSerif Nerd Font Propo Condensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-CondensedThinItalic.ttf//NotoSerif Nerd Font Propo Condensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraBold.ttf//NotoSerif Nerd Font Propo ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraBoldItalic.ttf//NotoSerif Nerd Font Propo ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedBlack.ttf//NotoSerif Nerd Font Propo ExtraCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedBlackItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedBold.ttf//NotoSerif Nerd Font Propo ExtraCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedBoldItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedExtraBold.ttf//NotoSerif Nerd Font Propo ExtraCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedExtraBoldItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedExtraLight.ttf//NotoSerif Nerd Font Propo ExtraCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedExtraLightItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedLight.ttf//NotoSerif Nerd Font Propo ExtraCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedLightItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedMedium.ttf//NotoSerif Nerd Font Propo ExtraCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedMediumItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedRegular.ttf//NotoSerif Nerd Font Propo ExtraCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedSemiBold.ttf//NotoSerif Nerd Font Propo ExtraCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedSemiBoldItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedThin.ttf//NotoSerif Nerd Font Propo ExtraCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraCondensedThinItalic.ttf//NotoSerif Nerd Font Propo ExtraCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraLight.ttf//NotoSerif Nerd Font Propo ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ExtraLightItalic.ttf//NotoSerif Nerd Font Propo ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Italic.ttf//NotoSerif Nerd Font Propo Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Light.ttf//NotoSerif Nerd Font Propo Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-LightItalic.ttf//NotoSerif Nerd Font Propo Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Medium.ttf//NotoSerif Nerd Font Propo Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-MediumItalic.ttf//NotoSerif Nerd Font Propo Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Regular.ttf//NotoSerif Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiBold.ttf//NotoSerif Nerd Font Propo SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiBoldItalic.ttf//NotoSerif Nerd Font Propo SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedBlack.ttf//NotoSerif Nerd Font Propo SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedBlackItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedBold.ttf//NotoSerif Nerd Font Propo SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedBoldItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedExtraBold.ttf//NotoSerif Nerd Font Propo SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedExtraBoldItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedExtraLight.ttf//NotoSerif Nerd Font Propo SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedExtraLightItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedLight.ttf//NotoSerif Nerd Font Propo SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedLightItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedMedium.ttf//NotoSerif Nerd Font Propo SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedMediumItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedRegular.ttf//NotoSerif Nerd Font Propo SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedSemiBold.ttf//NotoSerif Nerd Font Propo SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedSemiBoldItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedThin.ttf//NotoSerif Nerd Font Propo SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-SemiCondensedThinItalic.ttf//NotoSerif Nerd Font Propo SemiCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-Thin.ttf//NotoSerif Nerd Font Propo Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFontPropo-ThinItalic.ttf//NotoSerif Nerd Font Propo Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Regular.ttf//NotoSerif Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiBold.ttf//NotoSerif Nerd Font SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiBoldItalic.ttf//NotoSerif Nerd Font SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedBlack.ttf//NotoSerif Nerd Font SemiCondensed Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedBlackItalic.ttf//NotoSerif Nerd Font SemiCondensed Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedBold.ttf//NotoSerif Nerd Font SemiCondensed Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedBoldItalic.ttf//NotoSerif Nerd Font SemiCondensed Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedExtraBold.ttf//NotoSerif Nerd Font SemiCondensed ExtraBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedExtraBoldItalic.ttf//NotoSerif Nerd Font SemiCondensed ExtraBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedExtraLight.ttf//NotoSerif Nerd Font SemiCondensed ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedExtraLightItalic.ttf//NotoSerif Nerd Font SemiCondensed ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedItalic.ttf//NotoSerif Nerd Font SemiCondensed Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedLight.ttf//NotoSerif Nerd Font SemiCondensed Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedLightItalic.ttf//NotoSerif Nerd Font SemiCondensed Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedMedium.ttf//NotoSerif Nerd Font SemiCondensed Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedMediumItalic.ttf//NotoSerif Nerd Font SemiCondensed Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedRegular.ttf//NotoSerif Nerd Font SemiCondensed Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedSemiBold.ttf//NotoSerif Nerd Font SemiCondensed SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedSemiBoldItalic.ttf//NotoSerif Nerd Font SemiCondensed SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedThin.ttf//NotoSerif Nerd Font SemiCondensed Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-SemiCondensedThinItalic.ttf//NotoSerif Nerd Font SemiCondensed Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-Thin.ttf//NotoSerif Nerd Font Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/noto-nerd/NotoSerifNerdFont-ThinItalic.ttf//NotoSerif Nerd Font Thin Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-Black.otf//Source Code Pro Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-Black.ttf//Source Code Pro Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-BlackItalic.ttf//Source Code Pro Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-BlackIt.otf//Source Code Pro Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-Bold.otf//Source Code Pro Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-Bold.ttf//Source Code Pro Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-BoldIt.otf//Source Code Pro Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-BoldItalic.ttf//Source Code Pro Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-ExtraLight.otf//Source Code Pro ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-ExtraLight.ttf//Source Code Pro ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-ExtraLightIt.otf//Source Code Pro ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-ExtraLightItalic.ttf//Source Code Pro ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-Italic.ttf//Source Code Pro Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-It.otf//Source Code Pro Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-Light.ttf//Source Code Pro Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-Light.otf//Source Code Pro Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-LightIt.otf//Source Code Pro Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-LightItalic.ttf//Source Code Pro Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-Medium.otf//Source Code Pro Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-Medium.ttf//Source Code Pro Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-MediumItalic.ttf//Source Code Pro Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-MediumIt.otf//Source Code Pro Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-Regular.otf//Source Code Pro Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-Regular.ttf//Source Code Pro Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-Semibold.otf//Source Code Pro Semibold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-SemiBold.ttf//Source Code Pro Semibold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceCodePro-SemiBoldItalic.ttf//Source Code Pro Semibold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/usr/share/fonts/truetype/SourceCodePro-SemiboldIt.otf//Source Code Pro Semibold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-Black.ttf//Source Sans Pro Black" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-BlackItalic.ttf//Source Sans Pro Black Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-Bold.ttf//Source Sans Pro Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-BoldItalic.ttf//Source Sans Pro Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-ExtraLight.ttf//Source Sans Pro ExtraLight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-ExtraLightItalic.ttf//Source Sans Pro ExtraLight Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-Italic.ttf//Source Sans Pro Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-Light.ttf//Source Sans Pro Light" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-LightItalic.ttf//Source Sans Pro Light Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-Regular.ttf//Source Sans Pro Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-Semibold.ttf//Source Sans Pro Semibold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/source-sans/SourceSansPro-SemiboldItalic.ttf//Source Sans Pro Semibold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFont-Bold.ttf//UbuntuMono Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFont-BoldItalic.ttf//UbuntuMono Nerd Font Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFont-Italic.ttf//UbuntuMono Nerd Font Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontMono-Bold.ttf//UbuntuMono Nerd Font Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontMono-BoldItalic.ttf//UbuntuMono Nerd Font Mono Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontMono-Italic.ttf//UbuntuMono Nerd Font Mono Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontMono-Regular.ttf//UbuntuMono Nerd Font Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontPropo-Bold.ttf//UbuntuMono Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontPropo-BoldItalic.ttf//UbuntuMono Nerd Font Propo Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontPropo-Italic.ttf//UbuntuMono Nerd Font Propo Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFontPropo-Regular.ttf//UbuntuMono Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-mono-nerd/UbuntuMonoNerdFont-Regular.ttf//UbuntuMono Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-Bold.ttf//UbuntuSansMono Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-BoldItalic.ttf//UbuntuSansMono Nerd Font Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-Italic.ttf//UbuntuSansMono Nerd Font Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-Medium.ttf//UbuntuSansMono Nerd Font Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-MediumItalic.ttf//UbuntuSansMono Nerd Font Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-Bold.ttf//UbuntuSansMono Nerd Font Mono Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-BoldItalic.ttf//UbuntuSansMono Nerd Font Mono Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-Italic.ttf//UbuntuSansMono Nerd Font Mono Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-Medium.ttf//UbuntuSansMono Nerd Font Mono Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-MediumItalic.ttf//UbuntuSansMono Nerd Font Mono Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-Regular.ttf//UbuntuSansMono Nerd Font Mono Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-SemiBold.ttf//UbuntuSansMono Nerd Font Mono SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontMono-SemiBoldItalic.ttf//UbuntuSansMono Nerd Font Mono SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-Bold.ttf//UbuntuSansMono Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-BoldItalic.ttf//UbuntuSansMono Nerd Font Propo Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-Italic.ttf//UbuntuSansMono Nerd Font Propo Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-Medium.ttf//UbuntuSansMono Nerd Font Propo Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-MediumItalic.ttf//UbuntuSansMono Nerd Font Propo Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-Regular.ttf//UbuntuSansMono Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-SemiBold.ttf//UbuntuSansMono Nerd Font Propo SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFontPropo-SemiBoldItalic.ttf//UbuntuSansMono Nerd Font Propo SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-Regular.ttf//UbuntuSansMono Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-SemiBold.ttf//UbuntuSansMono Nerd Font SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansMonoNerdFont-SemiBoldItalic.ttf//UbuntuSansMono Nerd Font SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-Bold.ttf//UbuntuSans Nerd Font Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-BoldItalic.ttf//UbuntuSans Nerd Font Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-Italic.ttf//UbuntuSans Nerd Font Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-Medium.ttf//UbuntuSans Nerd Font Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-MediumItalic.ttf//UbuntuSans Nerd Font Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-Bold.ttf//UbuntuSans Nerd Font Propo Bold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-BoldItalic.ttf//UbuntuSans Nerd Font Propo Bold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-Italic.ttf//UbuntuSans Nerd Font Propo Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-Medium.ttf//UbuntuSans Nerd Font Propo Medium" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-MediumItalic.ttf//UbuntuSans Nerd Font Propo Medium Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-Regular.ttf//UbuntuSans Nerd Font Propo Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-SemiBold.ttf//UbuntuSans Nerd Font Propo SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFontPropo-SemiBoldItalic.ttf//UbuntuSans Nerd Font Propo SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-Regular.ttf//UbuntuSans Nerd Font Regular" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-SemiBold.ttf//UbuntuSans Nerd Font SemiBold" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:/home/kevin/.local/share/fonts/ubuntu-sans-nerd/UbuntuSansNerdFont-SemiBoldItalic.ttf//UbuntuSans Nerd Font SemiBold Italic" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/16_10.gtp//16×10" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/16_9.gtp//16×9" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/3_2-Landscape.gtp//3×2 Landscape" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/3_2-Portrait.gtp//3×2 Portrait" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/4_3-Landscape.gtp//4×3 Landscape" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/4_3-Portrait.gtp//4×3 Portrait" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Airbrush.gtp//Airbrush" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Airbrush-Color-From-Gradient.gtp//Airbrush (Color From Gradient)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Basic-Knife.gtp//Basic Knife" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Basic-Round.gtp//Basic Round" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Basic-Round-Detail.gtp//Basic Round Detail" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Sketch/Blue-Pen.gtp//Blue Pen (Multiply)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Bristles.gtp//Bristles" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Selection/Circle-200px.gtp//Circle 200px" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/Crop-16-9.gtp//Crop 16:9" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/Crop-Composition.gtp//Crop Composition" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Eraser-Hard.gtp//Eraser Hard" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Sketch/Eraser-Soft.gtp//Eraser Soft" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Selection/Feathered-Selection.gtp//Feathered Selection" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/Fill-Paper.gtp//Fill Paper (Multiply ! Sel.Pattern)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/FX-Confetti.gtp//FX Confetti" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/FX-Radial-Softlight.gtp//FX Radial Softlight" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/Glow-Lights.gtp//Glow Lights (Addition !)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Sketch/Ink-Smooth.gtp//Ink Smooth" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Sketch/Ink-Thin.gtp//Ink Thin" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Noise.gtp//Noise" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Paintbrush-Color-From-Gradient.gtp//Paintbrush (Color From Gradient)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Sketch/Pencil.gtp//Pencil" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Pencil-Color-From-Gradient.gtp//Pencil (Color From Gradient)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Sketch/Pencil-Soft.gtp//Pencil Soft" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/Smooth-Clone.gtp//Smooth Clone (Press.Ctrl)" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Smudge-Rough.gtp//Smudge Rough" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Smudge-Soft.gtp//Smudge Soft" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Soft-Oil.gtp//Soft Oil Brush" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Splatters.gtp//Splatters" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Crop/Square.gtp//Square" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Structure.gtp//Structure" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/Paint/Vegetal.gtp//Vegetation" checksum="(null)">
+  </resource>
+
+  <resource identifier="external:${gimp_data_dir}/tool-presets/FX/Vignette.gtp//Vignette" checksum="(null)">
+  </resource>
+</tags>

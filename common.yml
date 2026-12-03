@@ -1,0 +1,26 @@
+---
+# Run with:  ansible-playbook desktop.yml   (or laptop.yml / vm.yml)
+# Or:        ansible-playbook common.yml --limit desktop
+- name: Configure openSUSE Tumbleweed machine
+  hosts: "{{ target | default('all') }}"
+  become: true
+  pre_tasks:
+    - name: Require one machine per run
+      ansible.builtin.assert:
+        that: ansible_play_hosts_all | length == 1
+        fail_msg: "Pick one machine: ansible-playbook desktop.yml (or laptop.yml, vm.yml)"
+      tags: [always]
+  roles:
+    - role: repos
+      tags: [repos, packages]
+    - role: packages
+      tags: [packages]
+    - role: codecs
+      tags: [codecs, packages]
+    - role: flatpaks
+      tags: [flatpaks, packages]
+    - role: system              # /etc: sudo, zypper timer, zram, boot, keyd, SDDM
+      tags: [system]
+    - role: user                # home folder: user-dirs, portal, GTK theme
+      become_user: "{{ main_user }}"
+      tags: [user]

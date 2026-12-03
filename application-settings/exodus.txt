@@ -1,0 +1,4 @@
+It's available as a deb package or an executable (appimage?) zip.
+
+Download the zip and put it into ~/.var/apps/.
+This is where flatpaks go. So it's appropriate.

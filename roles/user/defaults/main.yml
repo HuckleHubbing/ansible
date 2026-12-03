@@ -1,0 +1,77 @@
+---
+user_name: "{{ main_user | default('kevin') }}"
+user_home: "/home/{{ user_name }}"
+
+# Folders xdg-user-dirs makes on first login. Removed only if empty.
+user_default_dirs:
+  - Desktop
+  - Documents
+  - Downloads
+  - Music
+  - Pictures
+  - Public
+  - Templates
+  - Videos
+
+# Folders that user-dirs.dirs points to.
+user_xdg_dirs:
+  - temp
+  - pictures/screenshots
+
+# --- App configs ------------------------------------------------------------
+# First run on a machine always replaces existing configs with the repo copy.
+# After that (marker file below exists), only missing files are added, so
+# changes you make in the apps are kept.
+# To push the repo copy again on purpose:
+#   ansible-playbook desktop.yml --tags configs -e user_config_overwrite=true
+# Or delete the marker file to make the next run count as a first run.
+user_config_overwrite: false
+user_configs_marker: .config/ansible-configs-done
+
+# src: under roles/user/files/   dest: under the home folder.
+# A trailing / copies a folder's contents. Missing src entries are skipped.
+user_configs:
+  - { src: cosmic/, dest: .config/cosmic/ }
+  - { src: thunar/dotconfig-Thunar/, dest: .config/Thunar/ }
+  - { src: fish/, dest: .config/fish/ }
+  - { src: zed/, dest: .config/zed/ }
+  - { src: keepassxc/, dest: .config/keepassxc/ }
+  - { src: GIMP/, dest: .config/GIMP/ }
+  - { src: gthumb/filters.xml, dest: .config/gthumb/filters.xml }
+  - { src: gthumb/selections.xml, dest: .config/gthumb/selections.xml }
+  - { src: gthumb/active_filter.xml, dest: .config/gthumb/active_filter.xml }
+  - { src: filezilla/filezilla.xml, dest: .config/filezilla/filezilla.xml }
+  - { src: filezilla/filters.xml, dest: .config/filezilla/filters.xml }
+  - { src: filezilla/layout.xml, dest: .config/filezilla/layout.xml }
+  - { src: filezilla/sitemanager.xml, dest: .config/filezilla/sitemanager.xml }
+  - { src: filezilla/hostkeys.xml, dest: .config/filezilla/hostkeys.xml }
+  - { src: marktext/preferences.json, dest: .config/marktext/preferences.json }
+  # LibreOffice: toolbars/menus (config/), shortcuts + options + theme
+  # (registrymodifications.xcu), and templates (template/).
+  - { src: libreoffice/config/, dest: .config/libreoffice/4/user/config/ }
+  - { src: libreoffice/registrymodifications.xcu, dest: .config/libreoffice/4/user/registrymodifications.xcu }
+  - { src: libreoffice/K2-Writer1.ott, dest: .config/libreoffice/4/user/template/K2-Writer1.ott }
+  - { src: libreoffice/K2-Calc.ots, dest: .config/libreoffice/4/user/template/K2-Calc.ots }
+
+# Thunar's view settings live in xfconf. Handled on its own (see tasks).
+user_thunar_xfconf: xfce4/xfconf/xfce-perchannel-xml/thunar.xml
+
+# --- Wallpaper ------------------------------------------------------------------
+# Every image in roles/user/files/wallpapers/ is copied to ~/pictures/wallpapers/.
+# user_wallpaper picks which one COSMIC shows. Desktop overrides it in
+# host_vars/desktop.yml.
+user_wallpaper: pattern-stripes-blue-dark.jpg
+
+# GTK theme (adw-gtk3), latest GitHub release. Name must match the folder
+# in ~/.local/share/themes/.
+user_gtk_theme: adw-gtk3-dark
+user_adw_gtk3_api: https://api.github.com/repos/lassekongo83/adw-gtk3/releases/latest
+
+# --- dconf (GSettings) app settings -------------------------------------------
+# Every roles/user/files/dconf/<path>.ini is loaded into your user settings.
+# File name = dconf path with dots: org.yorba.shotwell.ini -> /org/yorba/shotwell/
+# Make one with:  dconf dump /org/yorba/shotwell/ > org.yorba.shotwell.ini
+# Run the dump outside COSMIC's profile so it reads the right file:
+#   env -u DCONF_PROFILE dconf dump /org/yorba/shotwell/
+# Loaded on the first run, or where that path is still empty, or with
+# user_config_overwrite=true.

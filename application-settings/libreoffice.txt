@@ -1,0 +1,49 @@
+################################
+###### Keyboard Shortcuts ######
+################################
+
+LibreOffice
+F4            ==        Sidebar
+Ctrl+H        ==        Insert Hyperlink
+Ctrl+V        ==        Paste Unformated Text
+Ctrl+Shift+F  ==        Find & Replace
+
+###### Calc ######
+Ctrl+Shift+C  ==        Fill Down
+
+
+
+#####################
+###### Formats ######
+#####################
+
+Tools --> Options --> Languages and Locales --> General
+Locale Setting: English (Canada)
+
+
+
+###############################
+###### Font Substitution ######
+###############################
+	+ Writer
+		+ Add a font conversion for default font to Source Sans Pro
+	+ Calc
+		+ Create styles in the default. 
+			+ K2 Base
+			+ K2 Blue Gray 100
+			+ K2 Gray 900
+		+ Border padding to 3pt. 
+		+ Add a font conversion for default font to Source Sans Pro
+		+ Option -> General = Enter action, expand formatting/references.
+		- Do not select to update references when sorting.
+
+
+##########################
+###### Transparancy ######
+##########################
+
+Makes the selection in Calc to black and visible.
+
+Tools --> Options --> Advanced --> Open Configuration Editor
+Search for "TransparentSelection"
+Change from true to false

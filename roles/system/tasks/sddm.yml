@@ -1,0 +1,40 @@
+---
+# sddm.md: monochrome theme. Not in openSUSE repos; pulled from GitHub.
+- name: Check for SDDM theme
+  ansible.builtin.stat:
+    path: "/usr/share/sddm/themes/{{ system_sddm_theme }}"
+  register: system_sddm_theme_stat
+  when: system_sddm_theme | length > 0
+
+- name: Download and unpack theme repo
+  ansible.builtin.unarchive:
+    src: "{{ system_sddm_theme_repo_archive }}"
+    dest: /tmp
+    remote_src: true
+  when:
+    - system_sddm_theme | length > 0
+    - not system_sddm_theme_stat.stat.exists
+
+- name: Copy theme into /usr/share/sddm/themes
+  ansible.builtin.copy:
+    src: "/tmp/{{ system_sddm_theme_subdir }}/"
+    dest: "/usr/share/sddm/themes/{{ system_sddm_theme }}/"
+    remote_src: true
+    mode: preserve
+  when:
+    - system_sddm_theme | length > 0
+    - not system_sddm_theme_stat.stat.exists
+
+- name: Create /etc/sddm.conf.d
+  ansible.builtin.file:
+    path: /etc/sddm.conf.d
+    state: directory
+    mode: "0755"
+  when: system_sddm_theme | length > 0
+
+- name: Select SDDM theme
+  ansible.builtin.copy:
+    src: sddm.conf.d/10-theme.conf
+    dest: /etc/sddm.conf.d/10-theme.conf
+    mode: "0644"
+  when: system_sddm_theme | length > 0

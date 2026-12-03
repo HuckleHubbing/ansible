@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh zypper repositories once a day at 11 AM
+
+[Timer]
+OnCalendar=*-*-* 11:00:00
+RandomizedDelaySec=10min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,14 @@
+# Every host runs against itself (connection: local).
+# Pick the machine by playbook: desktop.yml, laptop.yml, vm.yml
+all:
+  vars:
+    ansible_connection: local
+    ansible_python_interpreter: /usr/bin/python3
+  children:
+    workstations:        # full app set
+      hosts:
+        desktop:
+        laptop:
+    vms:                 # base + desktop only
+      hosts:
+        vm:

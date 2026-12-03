@@ -1,0 +1,76 @@
+---
+# OS: OpenSUSE Tumbleweed
+# Machine Type: Any. Applies to every machine: desktop, laptop, VMs.
+# Notes: Additional packages will be needed for the different types/uses of systems (desktop, vm).
+# Lists merge: base_* (here) + app_* (workstations.yml).
+
+main_user: kevin
+
+# --- Third-party zypper repos -------------------------------------------
+# key: GPG key imported before the repo is added.
+base_repos:
+  - name: X11_COSMIC_Next
+    repo: https://download.opensuse.org/repositories/X11:COSMIC:Next/openSUSE_Factory/
+    key: https://download.opensuse.org/repositories/X11:COSMIC:Next/openSUSE_Factory/repodata/repomd.xml.key
+  - name: vivaldi
+    repo: https://repo.vivaldi.com/archive/rpm/x86_64/
+    key: https://repo.vivaldi.com/archive/linux_signing_key.pub
+  - name: MEGAsync               # same name the megacmd package gives its repo; avoids a duplicate
+    repo: https://mega.nz/linux/repo/openSUSE_Tumbleweed/
+    key: https://mega.nz/linux/repo/openSUSE_Tumbleweed/repodata/repomd.xml.key
+
+# --- zypper packages ---------------------------------------------------------
+base_packages:
+  - adobe-sourcesanspro-fonts   # Source Sans Pro
+  - bat
+  - cosmic-edit
+  - cosmic-ext-calculator
+  - cosmic-player
+  - cosmic-screenshot
+  - cronie
+  - dbus-1-daemon               # dbus-run-session: lets Ansible set GTK/dconf settings from a TTY
+  - fd
+  - file-roller
+  - filezilla
+  - fish
+  - flatpak
+  - flatseal
+  - gnome-characters
+  - gnome-disk-utility
+  - gthumb
+  - keepassxc
+  - libreoffice
+  - libreoffice-gtk3            # GTK3 drawing; without it LibreOffice falls back to old X11 look
+  - lsd
+#  - noto-sans-mono-fonts       # COSMIC monospace + terminal font
+  - megacmd                  # MEGA repo
+  - nerdfonts-symbolsonly-fonts
+  - opi
+  - paper-icon-theme
+  - papirus-folders
+  - papirus-icon-theme
+  - patterns-cosmic-basic
+  - perl-File-MimeInfo
+  - sddm
+  - sddm-greeter-qt6
+  - thunar
+  - trash-cli
+  - ubuntu-fonts
+  - vivaldi-stable           # Vivaldi repo
+  - zed
+
+# Standalone RPMs with no repo. Versioned URLs: update when you want a newer build.
+# Leave url empty to skip. Unsigned RPMs are accepted (see roles/packages).
+base_rpm_urls:
+  - name: marktext
+    url: "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.rpm"
+
+# --- Flatpaks (Flathub) --------------------------------------------------
+base_flatpaks: []
+
+# --- keyd (Dvorak at device level) -----------------------------------------
+# On for workstations; off in vms.yml (VMs get Dvorak from the host's keyd).
+system_keyd_enabled: true
+
+# --- Display manager ----------------------------------------------------------
+display_manager: sddm          # or cosmic-greeter

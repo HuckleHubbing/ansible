@@ -1,0 +1,26 @@
+####################################################
+###### Extensions for Chromium-Based Browsers ######
+####################################################
+
+As of 2026-03-27
+
+AdBlocker Ultimate
+Consent-O-Matic
+Dark Reader
+KeePassXC-Browser
+Maximize Video
+Proton VPN: Fast & Secure
+    Pretty sure this is Vivaldi-provided.
+Rename Monkey
+Video DownloadHelper
+Page Align Center?
+
+
+#####################
+###### Vivaldi ######
+#####################
+
+Built-in sync doesn't seem to do jack shit.
+The profile settings are all in ~/.config/vivaldi/Default
+It's a 3gb folder, but it's all there.
+

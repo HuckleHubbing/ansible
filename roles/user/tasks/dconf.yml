@@ -1,0 +1,32 @@
+---
+# Per-user dconf settings from roles/user/files/dconf/*.ini (see defaults).
+# Same D-Bus/profile handling as the GTK theme step in main.yml.
+- name: Find dconf files in the repo
+  ansible.builtin.set_fact:
+    user_dconf_files: >-
+      {{ query('ansible.builtin.fileglob', role_path ~ '/files/dconf/*.ini')
+         if (role_path ~ '/files/dconf') is directory else [] }}
+
+- name: Read current dconf settings
+  ansible.builtin.command: >-
+    env -u DCONF_PROFILE dbus-run-session dconf dump
+    /{{ item | basename | regex_replace('\.ini$', '') | replace('.', '/') }}/
+  loop: "{{ user_dconf_files }}"
+  loop_control:
+    label: "{{ item | basename }}"
+  register: user_dconf_current
+  changed_when: false
+
+- name: Load dconf settings
+  ansible.builtin.shell: >-
+    env -u DCONF_PROFILE dbus-run-session dconf load
+    /{{ item.item | basename | regex_replace('\.ini$', '') | replace('.', '/') }}/
+    < {{ item.item | quote }}
+  loop: "{{ user_dconf_current.results }}"
+  loop_control:
+    label: "{{ item.item | basename }}"
+  when: >-
+    item.stdout | trim | length == 0
+    or (user_configs_force | default(user_config_overwrite)
+        and item.stdout | trim != lookup('ansible.builtin.file', item.item) | trim)
+  changed_when: true
