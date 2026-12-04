@@ -9,8 +9,7 @@ app_packages: []
 # Leave url empty to skip.
 app_rpm_urls: []
 
-app_flatpaks:
-  - io.github.quodlibet.ExFalso
+app_flatpaks: []
 
 app_services: []
 
@@ -18,7 +17,7 @@ app_services: []
 system_keyd_enabled: false
 
 # Papirus folder color (papirus-folders -l --theme Papirus for the list).
-papirus_folder_color: carmine
+papirus_folder_color: brown
 
 # zram swap: off. VMs keep the installer's swap partition.
 system_zram_enabled: false
