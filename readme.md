@@ -29,21 +29,21 @@ In a TTY, if the font is too small, use `sudo setfont -d` to double it.
 
 ## Install Prerequisites
 
-Need *megatools* and *ansible*
+Need *ansible* and *git*.
 
-*Megatools* is used because it's in the openSUSE repos whereas *megaCmd* is not. *Megatools* can get the job done, even if it's not pretty.
+*git* is used because it's easier than using `wget` for the file. It's simple, easy-to-remember command. Whereas `wget` is pointing to `https://github.com/HuckleHubbing/ansible/archive/master.tar.gz`.
 
 ```sh
-sudo zypper in megatools ansible
+sudo zypper in ansible git
 ```
 
 ## Download Ansible Files
 
-Download the ansible files from mega.
+Download the ansible files from the public github repository.
 
-**Download ansible files**
-
-
+```sh
+git clone https://github.com/HuckleHubbing/ansible ./
+```
 
 ## Run the Playbook
 

@@ -50,8 +50,8 @@ user_configs:
   # (registrymodifications.xcu), and templates (template/).
   - { src: libreoffice/config/, dest: .config/libreoffice/4/user/config/ }
   - { src: libreoffice/registrymodifications.xcu, dest: .config/libreoffice/4/user/registrymodifications.xcu }
-  - { src: libreoffice/K2-Writer1.ott, dest: .config/libreoffice/4/user/template/K2-Writer1.ott }
-  - { src: libreoffice/K2-Calc.ots, dest: .config/libreoffice/4/user/template/K2-Calc.ots }
+  - { src: libreoffice/k2-writer.ott, dest: .config/libreoffice/4/user/template/k2-writer.ott }
+  - { src: libreoffice/k2-calc.ots, dest: .config/libreoffice/4/user/template/k2-calc.ots }
 
 # Thunar's view settings live in xfconf. Handled on its own (see tasks).
 user_thunar_xfconf: xfce4/xfconf/xfce-perchannel-xml/thunar.xml
