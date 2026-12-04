@@ -46,6 +46,7 @@ base_packages:
   - megacmd                  # MEGA repo
   - nerdfonts-symbolsonly-fonts
   - opi
+  - oxygen6-cursors            # cursor theme (Oxygen Yellow)
   - paper-icon-theme
   - papirus-folders
   - papirus-icon-theme
@@ -74,3 +75,10 @@ system_keyd_enabled: true
 
 # --- Display manager ----------------------------------------------------------
 display_manager: sddm          # or cosmic-greeter
+
+# --- Mouse cursor ---------------------------------------------------------------
+# Theme from oxygen6-cursors. Set in three places (system + user roles):
+# /etc/environment (COSMIC compositor), ~/.icons/default (older/X11 apps),
+# gsettings (GTK apps like Thunar).
+cursor_theme: Oxygen_Yellow
+cursor_size: 24

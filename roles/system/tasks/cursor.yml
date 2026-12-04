@@ -1,0 +1,16 @@
+---
+# COSMIC's compositor (cosmic-comp) takes the cursor from these variables.
+# PAM reads /etc/environment at login, before COSMIC starts, so the session
+# always gets them. lineinfile changes only these two lines.
+- name: Set cursor theme in /etc/environment
+  ansible.builtin.lineinfile:
+    path: /etc/environment
+    regexp: "^{{ item.key }}="
+    line: "{{ item.key }}={{ item.value }}"
+    create: true
+    mode: "0644"
+  loop:
+    - { key: XCURSOR_THEME, value: "{{ cursor_theme }}" }
+    - { key: XCURSOR_SIZE, value: "{{ cursor_size }}" }
+  loop_control:
+    label: "{{ item.key }}"

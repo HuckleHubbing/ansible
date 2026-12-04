@@ -111,6 +111,42 @@
   changed_when: true
   tags: [user, theme]
 
+# --- Mouse cursor --------------------------------------------------------------
+# Fallback cursor theme for older and X11 apps. They look in ~/.icons, not
+# ~/.local/share/icons.
+- name: Create ~/.icons/default
+  ansible.builtin.file:
+    path: "{{ user_home }}/.icons/default"
+    state: directory
+    mode: "0755"
+  tags: [user, cursor]
+
+- name: Set fallback cursor theme
+  ansible.builtin.copy:
+    dest: "{{ user_home }}/.icons/default/index.theme"
+    mode: "0644"
+    content: |
+      [Icon Theme]
+      Inherits={{ cursor_theme }}
+  tags: [user, cursor]
+
+# GTK apps (Thunar, etc.) read the cursor from gsettings.
+- name: Read current GTK cursor theme
+  ansible.builtin.command: >-
+    env -u DCONF_PROFILE dbus-run-session
+    gsettings get org.gnome.desktop.interface cursor-theme
+  register: user_cursor_current
+  changed_when: false
+  tags: [user, cursor]
+
+- name: Set GTK cursor theme
+  ansible.builtin.command: >-
+    env -u DCONF_PROFILE dbus-run-session
+    gsettings set org.gnome.desktop.interface cursor-theme {{ cursor_theme }}
+  when: user_cursor_current.stdout | trim != "'" ~ cursor_theme ~ "'"
+  changed_when: true
+  tags: [user, cursor]
+
 # --- App configs ---------------------------------------------------------
 - name: App configs
   ansible.builtin.import_tasks: configs.yml

@@ -27,3 +27,7 @@
 - name: Papirus folder color
   ansible.builtin.import_tasks: papirus.yml
   tags: [system, papirus]
+
+- name: Mouse cursor theme
+  ansible.builtin.import_tasks: cursor.yml
+  tags: [system, cursor]
