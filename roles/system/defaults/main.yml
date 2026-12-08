@@ -4,7 +4,7 @@
 
 # --- User ------------------------------------------------------------------
 system_user: "{{ main_user | default('kevin') }}"
-system_user_groups: [wheel]
+system_user_groups: [wheel, systemd-journal]
 
 # Config files copied as-is live in roles/system/files/, laid out like /etc:
 #   sudoers.d/kevin, sudoers.d/pwfeedback      -> /etc/sudoers.d/
