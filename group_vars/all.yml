@@ -53,6 +53,7 @@ base_packages:
   - papirus-icon-theme
   - patterns-cosmic-basic
   - perl-File-MimeInfo
+  - poppler-tools
   - sddm
   - sddm-greeter-qt6
   - thunar
