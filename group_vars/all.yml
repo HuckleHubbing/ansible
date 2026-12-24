@@ -28,7 +28,7 @@ base_packages:
   - cosmic-player
   - cosmic-screenshot
   - cronie
-  - dbus-1-daemon               # dbus-run-session: lets Ansible set GTK/dconf settings from a TTY
+  - dbus-1-daemon # lets Ansible set GTK/dconf settings
   - fd
   - file-roller
   - filezilla
@@ -44,21 +44,21 @@ base_packages:
   - libreoffice-gtk3            # GTK3 drawing; without it LibreOffice falls back to old X11 look
   - lsd
 #  - noto-sans-mono-fonts       # COSMIC monospace + terminal font
-  - megacmd                  # MEGA repo
+  - megacmd # MEGA repo
   - nerdfonts-symbolsonly-fonts
   - opi
-  - oxygen6-cursors            # cursor theme (Oxygen Yellow)
+  - oxygen6-cursors # cursor theme (Oxygen Yellow)
   - paper-icon-theme
   - papirus-folders
   - papirus-icon-theme
   - patterns-cosmic-basic
-  - perl-File-MimeInfo
-  - poppler-tools
+  - perl-File-MimeInfo # To fix file association issues
+  - poppler-tools # PDF editing tools
   - sddm
   - sddm-greeter-qt6
   - thunar
   - trash-cli
-  - vivaldi-stable           # Vivaldi repo
+  - vivaldi-stable # Vivaldi repo
   - zed
 
 # Standalone RPMs with no repo. Versioned URLs: update when you want a newer build.

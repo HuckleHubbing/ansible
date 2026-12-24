@@ -4,13 +4,14 @@
 # Notes: These are in addition to group_vars/all.yml.
 
 app_packages:
-  - distrobox						# Currently only for Claude desktop
-  - exiv2							# To rename photos easily
+  - distrobox # Currently only for Claude desktop
+  - exiv2 # To rename photos easily
   - ffmpeg
   - foliate
+  - gamescope # For RDO's mouse fix
   - gimp
   - keyd
-  - kid3-cli						# Automating audio conversions to OPUS
+  - kid3-cli # Automating audio conversions to OPUS
   - luckybackup
   - opus-tools
   - pithos
