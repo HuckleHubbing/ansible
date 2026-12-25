@@ -30,11 +30,14 @@ app_rpm_urls:
 app_flatpaks:
   - com.heroicgameslauncher.hgl
   - com.usebottles.bottles
-  - io.exodus.Exodus
   - info.portfolio_performance.PortfolioPerformance
+  - io.exodus.Exodus
+  - io.github.OrangeDrangon.android-messages-desktop
   - io.github.quodlibet.QuodLibet
   - io.github.quodlibet.ExFalso
   - org.onlyoffice.desktopeditors
+  # Not on Flathub: installed from the developer's flatpakref URL.
+  - https://hylki.hyprlab.co/flatpak/co.hyprlab.Hylki.flatpakref
 
 # --- Codecs (Packman via `opi codecs`) ----------------------------------------
 install_codecs: true
